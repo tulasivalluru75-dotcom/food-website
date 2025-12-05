@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        main{
+            height: 100vh;
+            width: 100vw;
+            background-image:linear-gradient(to top right, rgb(236, 6, 6),rgb(170, 35, 35),rgb(244, 247, 245));
+        }
+        nav{
+            display: flex;
+            justify-content: space-around;
+            height: 100px;
+            align-items: center;
+        }
+        a{
+            text-decoration: none;
+            color: bisque;
+        }
+        li{
+            list-style: none;
+        }
+        nav>div:nth-child(2){
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 600px;
+            font-size: 25px;
+        }
+        nav>div:nth-child(1){
+            font-size: 30px;
+            font-weight: bolder;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        main>div>img{
+            border-radius: 50%;
+            height: 500px;
+            width: 500px;
+            position: absolute;
+            right: 200px;
+            top: 200px;
+            /* animation: spin 3s linear 0s; */
+        }
+        @keyframes spin {
+            0%{
+                transform: rotate(360deg);
+            }
+        }
+        main>div>button{
+            padding: 13px 70px;
+            position: absolute;
+            bottom: 300%;
+            left: 100px;
+            background-image: linear-gradient(to right, rgb(118, 174, 28),rgb(58, 58, 108),yellow);
+            border: none;
+        }
+        h1{
+            font-size: 28px;
+            width: 700px;
+            text-align: right;
+            position: absolute;
+            left: 80px;
+            top: 250px;
+        }
+        p{
+            width: 700px;
+            text-align: left;
+            position: absolute;
+            left: 80px;
+            top: 330px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <nav>
+            <div>
+                <li><a href="">Gradiant</a></li>
+            </div>
+            <div>
+                <li> <a href="">Home</a></li>
+                <li> <a href="">Service</a></li>
+                <li> <a href="">About us</a></li>
+                <li> <a href="">Help</a></li>
+                <i class="fa-solid fa-magnifying-glass fa-beat fa-2xs"></i>
+            </div>
+        </nav>
+        <div>
+            <img src="https://static.vecteezy.com/system/resources/previews/014/396/272/non_2x/presenting-and-pointing-side-product-using-thumb-of-beautiful-asian-woman-isolated-on-white-free-photo.jpg"
+                alt="">
+        </div>
+        <div>
+            <h1>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Voluptatem, laborum?</h1>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Placeat repellendus laudantium iusto eius!
+                Ea laudantium maiores mollitia! Mollitia laudantium tenetur et facilis repellat? Dicta asperiores
+                nemo exercitationem! Unde, autem quis?</p>
+            <button>Click</button>
+        </div>
+    </main>
+</body>
+</html>

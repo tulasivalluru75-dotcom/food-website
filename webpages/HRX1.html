@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HRX Website</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    integrity="sha512-KfkfwYDsLkIlwQp6LFnl8zNdLGxu9YAA1QvwINks4PhcElQSvqcyVLLD9aMhXd13uQjoXtEKNosOWaZqXgel0g=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    .feature-box {
+      background-color: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      margin: 80px auto;
+      max-width: 1200px;
+    }
+
+    .feature-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .btn-hrx {
+      background-color: #dc3545;
+      color: white;
+      border: none;
+    }
+
+    .btn-hrx:hover {
+      background-color: #b71c1c;
+    }
+
+    .card {
+      border: none;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    section img {
+      transition: transform 10s ease;
+    }
+
+    section:hover img {
+      transform: scale(1.05);
+    }
+footer {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+footer h5 {
+  color: #dc3545 !important; /* red section headings */
+}
+
+footer a {
+  color: #ccc !important;
+  transition: color 0.3s ease;
+}
+
+footer a:hover {
+  color: #ff3b3b !important;
+}
+
+footer img {
+  filter: brightness(100%);
+}
+</style>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <!-- <a class="navbar-brand fw-bold" href="#">HRX</a> -->
+         <img src="https://www.hrxbrand.com/img/footerlogo.f432dd37.png" alt="HRX Logo" style="width:60px; height:30px;">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav  align-items-center">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+          <li class="nav-item"><a class="nav-link" href="#categories">Categories</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-item ms-3">
+            <a href="#" class="nav-link">
+              <i class="fa-solid fa-cart-shopping fa-lg"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section with Video -->
+  <div class="position-relative overflow-hidden" style="height: 600px;">
+    <video class="position-absolute top-0 start-0 w-100 h-100" style="object-fit: cover;" autoplay muted loop
+      playsinline>
+      <source src="https://nimbuscluster.blob.core.windows.net/server01/hrx/home/HRX_ONLINE_22.1%201.mp4"
+        type="video/mp4">
+    </video>
+    <div class="position-relative h-100 d-flex align-items-center justify-content-center text-white">
+      <div class="text-center">
+        <h1 class="display-1 fw-bold">KEEP GOING</h1>
+        <p class="lead">Push Your Limits with HRX</p>
+        <button class="btn btn-danger btn-lg">SHOP NOW</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- COLLECTION Section -->
+  <hr>
+  <h1 class="text-center my-4 fw-bold">COLLECTION</h1>
+  <div class="container py-3">
+    <div class="row justify-content-center g-4">
+
+      <div class="col-md-4 col-lg-2">
+        <div class="card">
+          <img
+            src="https://nimbuscluster.blob.core.windows.net/server01/hrx/categoryImage/categoryImage-YCtouA1AU0ekE2nACd24b-1692771819"
+            height="250px" class="card-img-top" alt="Apparel">
+          <div class="card-body text-center">
+            <h5 class="card-title">APPAREL</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-2">
+        <div class="card">
+          <img
+            src="https://nimbuscluster.blob.core.windows.net/server01/hrx/categoryImage/categoryImage-sz-6mrQdJF9G99qrrNrnH-1692771851"
+            height="250px" class="card-img-top" alt="Accessories">
+          <div class="card-body text-center">
+            <h5 class="card-title">ACCESSORIES</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-2">
+        <div class="card">
+          <img
+            src="https://nimbuscluster.blob.core.windows.net/server01/hrx/categoryImage/categoryImage-Q448uStaNzSNTBVaYnmlq-1692771864"
+            height="250px" class="card-img-top" alt="Equipment">
+          <div class="card-body text-center">
+            <h5 class="card-title">EQUIPMENT</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-2">
+        <div class="card">
+          <img
+            src="https://nimbuscluster.blob.core.windows.net/server01/hrx/categoryImage/categoryImage-hKNRhm2SbL75wCZ2ZxyJ4-1692771878"
+            height="250px" class="card-img-top" alt="Eyewear">
+          <div class="card-body text-center">
+            <h5 class="card-title">EYEWEAR</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-2">
+        <div class="card">
+          <img
+            src="https://nimbuscluster.blob.core.windows.net/server01/hrx/categoryImage/categoryImage-_TVWjd48WI808jOaz_aM--1692771897"
+            height="250px" class="card-img-top" alt="Footwear">
+          <div class="card-body text-center">
+            <h5 class="card-title">FOOTWEAR</h5>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 col-lg-2">
+        <div class="card">
+          <img
+            src="https://nimbuscluster.blob.core.windows.net/server01/hrx/categoryImage/categoryImage-VfszynzKMnGxScRvtKNAr-1692771887"
+            height="250px" class="card-img-top" alt="Wearable">
+          <div class="card-body text-center">
+            <h5 class="card-title">WEARABLE</h5>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+
+
+
+  <!-- HRX TRANSFORMATIONS SECTION -->
+  <section class="container-fluid py-5 bg-dark text-white">
+    <div class="row align-items-center">
+      <!-- Left Image -->
+      <div class="col-md-6 p-0">
+        <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/kabir.png" alt="Kabir and Beyond"
+          class="img-fluid w-100" style="object-fit: cover; height: 100%;">
+      </div>
+      <!-- Right Content -->
+      <div class="col-md-6 px-5 py-4">
+        <h6 class="text-danger fw-bold text-uppercase mb-2">HRX Transformations</h6>
+        <h1 class="fw-bold display-5 text-uppercase mb-3">Kabir and Beyond</h1>
+        <h5 class="text-uppercase text-secondary mb-4">On the Next Adventure</h5>
+        <p class="lead mb-4">
+          The journey is often more memorable than the destination.<br>
+          No matter what you do, <span class="text-danger fw-bold">#TurnItUp</span> and don't forget to thrive while you
+          survive.<br>
+          You’ve seen a glimpse, now here’s the real deal.
+        </p>
+        <a href="#" class="btn btn-outline-light btn-lg rounded-circle p-3">
+          <i class="bi bi-play-fill fs-3"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+
+
+
+  <!-- Bootstrap Icons (for play button) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <!-- HRX CHALLENGE SECTION -->
+  <div class="container">
+    <div class="row feature-box align-items-center">
+      <!-- Image -->
+      <div class="col-md-6 p-0 feature-img">
+        <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/HR1.jpeg" alt="Workout">
+      </div>
+      <!-- Text Content -->
+      <div class="col-md-6 p-5">
+        <h6 class="text-danger fw-bold">HRX MIND FUEL</h6>
+        <h2 class="fw-bold mb-3">CHALLENGE YOUR LIMITS</h2>
+        <p class="text-muted mb-4">
+          Be a part of the tribe that’s limitless. Are you looking for some exciting challenges?
+          Then you have it all with HRX workout sessions that are specially designed with our trainers
+          to kickstart your fitness journey.
+        </p>
+
+        <div class="row text-center mb-4">
+          <div class="col-4">
+            <h4 class="fw-bold">1000+</h4>
+            <small class="text-muted">Community Members</small>
+          </div>
+          <div class="col-4">
+            <h4 class="fw-bold">40+</h4>
+            <small class="text-muted">Fitness Programmes</small>
+          </div>
+          <div class="col-4">
+            <h4 class="fw-bold">150+</h4>
+            <small class="text-muted">Fitness Channels</small>
+          </div>
+        </div>
+
+        <button class="btn btn-hrx px-4 py-2">FIND A WORKOUT</button>
+      </div>
+    </div>
+  </div>
+
+
+
+
+  <!-- HRX COMMUNITY SECTION -->
+  <section class="position-relative text-white text-center" style="height: 600px;">
+    <!-- Background Image -->
+    <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/banner-new.png"
+      class="position-absolute top-0 start-0 w-100 h-100" style="object-fit: cover; filter: brightness(45%);"
+      alt="HRX Community">
+
+    <!-- Overlay Content -->
+    <div class="position-relative h-100 d-flex flex-column justify-content-center align-items-center px-3">
+      <h6 class="text-danger fw-bold mb-2">HRX COMMUNITY</h6>
+      <h1 class="fw-bold display-5 text-uppercase mb-3">
+        Those Who Never Settle For Anything Less
+      </h1>
+      <p class="lead mb-4">
+        Join India’s most exciting homegrown fitness community.
+      </p>
+      <a href="#" class="btn btn-danger btn-lg fw-bold px-4 py-2">
+        JOIN THE COMMUNITY
+      </a>
+    </div>
+  </section>
+
+
+  <section class="py-5 bg-light text-center">
+    <div class="container">
+      <span class="text-danger fw-bold d-block mb-2">AFFILIATE BRANDS</span>
+      <h2 class="fw-bold mb-4">OUR PROUD PARTNERS</h2>
+
+      <!-- Bootstrap Carousel -->
+      <div id="partnerCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+
+          <!-- Slide 1 -->
+          <div class="carousel-item active">
+            <div class="row justify-content-center g-4">
+              <div class="col-6 col-md-4 col-lg-2">
+                <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/myntra.svg"
+                  class="img-fluid shadow-sm p-3 bg-white rounded" alt="Myntra">
+              </div>
+              <div class="col-6 col-md-4 col-lg-2">
+                <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/cult.svg"
+                  class="img-fluid shadow-sm p-3 bg-white rounded" alt="Cult">
+              </div>
+              <div class="col-6 col-md-4 col-lg-2">
+                <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/noise.svg"
+                  class="img-fluid shadow-sm p-3 bg-white rounded" alt="Noise">
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="carousel-item">
+            <div class="row justify-content-center g-4">
+              <div class="col-6 col-md-4 col-lg-2">
+                <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/flipkart.svg"
+                  class="img-fluid shadow-sm p-3 bg-white rounded" alt="Flipkart">
+              </div>
+              <div class="col-6 col-md-4 col-lg-2">
+                <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/bakarose.svg"
+                  class="img-fluid shadow-sm p-3 bg-white rounded" alt="Bakarose">
+              </div>
+              <div class="col-6 col-md-4 col-lg-2">
+                <img src="https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/eatfit.svg"
+                  class="img-fluid shadow-sm p-3 bg-white rounded" alt="Eatfit">
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Controls -->
+        <button class="carousel-control-prev" type="button" data-bs-target="#partnerCarousel" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#partnerCarousel" data-bs-slide="next">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Next</span>
+        </button>
+      </div>++
+    </div>
+  </section>
+
+
+  <section class="bg-dark text-white py-5">
+    <div id="hrxPressCarousel" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#hrxPressCarousel" data-bs-slide-to="0" class="active" aria-current="true"
+          aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#hrxPressCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#hrxPressCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <!-- Slides -->
+      <div class="carousel-inner">
+
+        <!-- Slide 1 -->
+        <div class="carousel-item active">
+          <div class="container">
+            <div class="row align-items-center">
+              <!-- Text -->
+              <div class="col-md-6 p-5">
+                <p class="text-danger fw-bold text-uppercase mb-2">Press Release</p>
+                <h2 class="fw-bold text-uppercase mb-4">
+                  INDIA GREETS:HRX BY HRITHIK ROSHAN AND...
+                </h2>
+                <p class="text-secondary mb-4">5 June 2023</p>
+                <a href="#" class="btn btn-danger px-4 py-2 fw-bold">Read More</a>
+              </div>
+              <!-- Image -->
+              <div class="col-md-6">
+                <img
+                  src="https://nimbuscluster.blob.core.windows.net/server01/hrx/pressRelease/pressRelease-llCgah7wjQNBl06Pwkj3--1690323521"
+                  class="d-block w-100 rounded" style="height: 450px; object-fit: cover;" alt="HRX Eatfit Store">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="carousel-item">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-md-6 p-5">
+                <p class="text-danger fw-bold text-uppercase mb-2">PRESS RELEASE</p>
+                <h2 class="fw-bold text-uppercase mb-4">
+                  LOKMAT TIMES:HRX TURNS THE OFFICIAL FAN
+                </h2>
+                <p class="text-secondary mb-4">20 July 2023</p>
+                <a href="#" class="btn btn-danger px-4 py-2 fw-bold">Read More</a>
+              </div>
+              <div class="col-md-6">
+                <img
+                  src="https://nimbuscluster.blob.core.windows.net/server01/hrx/pressRelease/pressRelease--K4laYESZsBl9FRGvLLwx-1691392451"
+                  class="d-block w-100 rounded" style="height: 450px; object-fit: cover;" alt="HRX Apparel">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slide 3 -->
+        <div class="carousel-item">
+          <div class="container">
+            <div class="row align-items-center">
+              <div class="col-md-6 p-5">
+                <p class="text-danger fw-bold text-uppercase mb-2">PRESS RELEASE</p>
+                <h2 class="fw-bold text-uppercase mb-4">
+                  REPUBLIC NEWS TODAY HRX BY HRITHIK
+                </h2>
+                <p class="text-secondary mb-4">10 August 2023</p>
+                <a href="#" class="btn btn-danger px-4 py-2 fw-bold">Read More</a>
+              </div>
+              <div class="col-md-6">
+                <img
+                  src="https://nimbuscluster.blob.core.windows.net/server01/hrx/pressRelease/pressRelease-w6SSlhMpvhuCXI9zketw9-1690323677"
+                  class="d-block w-100 rounded" style="height: 450px; object-fit: cover;" alt="HRX Campaign">
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#hrxPressCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#hrxPressCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </section>
+
+
+  <section class="py-5 text-center text-white position-relative"
+    style="background: url('https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/bannerr.png') center/cover no-repeat;">
+    <div class="container">
+      <div class="position-absolute top-0 start-0 w-100 h-100"
+        style='background-image: url("https://nimbuscluster.blob.core.windows.net/server01/hrx/HRX/bannerr.png");'>
+      </div>
+
+      
+      <p class="text-uppercase text-danger fw-bold mb-1">Press Release</p>
+      <h2 class="fw-bold text-uppercase mb-4">Hrithik Unveils Exclusive HRX NFT Collection</h2>
+
+      <div class="row g-4 justify-content-center align-items-center">
+        <!-- Image 1 -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card border-0 shadow-sm overflow-hidden">
+            <img src="https://www.hrxbrand.com/img/hrx_cafe.78f38726.jpg" class="card-img-top img-fluid"
+              alt="HRX by Eatfit">
+          </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card border-0 shadow-sm overflow-hidden">
+            <img src="https://www.hrxbrand.com/img/hrx_eatfit.363caa4d.jpg" class="card-img-top img-fluid"
+              alt="Eatfit Food">
+          </div>
+        </div>
+
+        <!-- Image 3 -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card border-0  overflow-hidden">
+            <img src="https://www.hrxbrand.com/img/hrx_gym.6db8d773.jpg" class="card-img-top img-fluid" alt="HRX Gym">
+          </div>
+        </div>
+
+        <!-- Image 4 -->
+        <div class="col-12 col-sm-6 col-lg-3">
+          <div class="card border-0 shadow-sm overflow-hidden">
+            <img src="https://www.hrxbrand.com/img/hrx_store.be6d6beb.jpg" class="card-img-top img-fluid"
+              alt="HRX Store">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  </div>
+  </section>
+
+<footer class="text-white py-5">
+  <div class="container">
+    <div class="row align-items-start">
+      
+      <!-- Logo + Social -->
+      <!-- <div class="col-lg-3 col-md-4 mb-4 text-center text-md-start"> -->
+       <div class="col-lg-3 col-md-4 mb-4 mb-md-0 text-center text-md-start">
+  <img src="https://www.hrxbrand.com/img/footerlogo.f432dd37.png" alt="HRX Logo" style="width:120px; height:auto;">
+
+        <div class="d-flex justify-content-md-start justify-content-center">
+          <a href="#" class="text-white me-4"><i class="bi bi-facebook fs-4"></i></a>
+          <a href="#" class="text-white me-4"><i class="bi bi-instagram fs-4"></i></a>
+          <a href="#" class="text-white me-4"><i class="bi bi-twitter-x fs-4"></i></a>
+          <a href="#" class="text-white"><i class="bi bi-youtube fs-4"></i></a>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <div class="col-lg-3 col-md-4 mb-4">
+        <h5 class="text-danger text-uppercase fw-bold mb-3">Navigation</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-secondary text-decoration-none d-block mb-2">Terms &amp; Conditions</a></li>
+          <li><a href="#" class="text-secondary text-decoration-none d-block mb-2">Terms of Use</a></li>
+        </ul>
+      </div>
+
+      <!-- Collections -->
+      <div class="col-lg-3 col-md-4 mb-4">
+        <h5 class="text-danger text-uppercase fw-bold mb-3">Collections</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-secondary text-decoration-none d-block mb-2">Featured</a></li>
+        </ul>
+      </div>
+
+      <!-- Community -->
+      <div class="col-lg-3 col-md-12 mb-4">
+        <h5 class="text-danger text-uppercase fw-bold mb-3">Community</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-secondary text-decoration-none d-block mb-2">HRX Hub</a></li>
+          <li><a href="#" class="text-secondary text-decoration-none d-block mb-2">Workouts</a></li>
+          <li><a href="#" class="text-secondary text-decoration-none d-block mb-2">Podcasts</a></li>
+          <li><a href="#" class="text-secondary text-decoration-none d-block mb-2">HRX Community</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+</body>
+
+</html>

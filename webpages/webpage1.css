@@ -1,0 +1,249 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fafafa;
+}
+nav {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 60px;
+    background-color: rgb(160, 50, 50);
+}
+a {
+    color: wheat;
+    text-decoration: none;
+    font-size: 20px;
+}
+p{
+    text-align: center;
+}
+ 
+#second {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 700px;
+    gap: 20px;
+}
+#first a {
+    font-size: 35px;
+    font-weight: bolder;
+}
+#second input {
+    padding: 5px 50px;
+    border-radius: 4px;
+    border: none;
+}
+.head {
+    padding: 35px;
+    background-color: #fff;
+    border-radius: 12px;
+    margin: 30px auto 0 auto;
+    max-width: 1200px;
+}
+
+.head h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 28px;
+}
+.food-list {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.food-list div {
+    text-align: center;
+}
+.food-list img {
+    border-radius: 50%;
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border: 4px solid #f4e4bc;
+}
+.food-list p {
+    margin-top: 12px;
+    font-size: 20px;
+}
+
+.brands {
+    padding: 35px;
+    background-color: #fff;
+    border-radius: 12px;
+    margin: 30px auto;
+    max-width: 1200px;
+}
+.brands h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+.brand-list {
+    display: flex;
+    justify-content: center;
+    gap: 34px;
+    flex-wrap: wrap;
+}
+.brand-list div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 130px;
+    gap: 8px;
+}
+.brand-list img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: #eee;
+    object-fit: cover;
+    border: 3px solid #cfd8dc;
+}
+.brand-list span {
+    font-size: 17px;
+    color: #233;
+}
+.brand-list span:last-child {
+    font-size: 15px;
+    color: #666;
+}
+
+.quote {
+    padding: 70px 0 30px 0;
+    background-image: url("https://png.pngtree.com/thumb_back/fw800/back_pic/03/70/92/9057b6fa2816639.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+    color: beige;
+}
+.quote h2 {
+    font-size: 35px;
+    width: 80vw;
+    margin: 0 auto 22px auto;
+}
+.quote p {
+    font-size: 22px;
+    width: 70vw;
+    margin: 0 auto 32px auto;
+    background: rgba(0,0,0,0.15);
+    padding: 10px;
+    border-radius: 8px;
+}
+.quote button {
+    padding: 12px 45px;
+    font-size: 22px;
+    background-color: rgb(56, 127, 56);
+    color: aliceblue;
+    border-radius: 5px;
+    border: none;
+    transition: background 0.3s, color 0.3s;
+    cursor: pointer;
+}
+.quote button:hover {
+    background: transparent;
+    color: black;
+    border: 2px solid rgb(56, 127, 56);
+}
+#main-item{
+    height: 500px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#sub-item{
+    height: 400px;
+    width:70% ;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    position: relative;
+    z-index: 4;
+}
+#item1{
+    height: 350px;
+    width: 30%;
+    position: relative;
+    transition: all 0.2s linear 0s;
+}
+#item1:hover{
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 1px 3px 10px black;
+}
+#item2{
+    height: 350px;
+    width: 30%;
+    position: relative;
+}
+#item2:hover{
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 1px 3px 10px black;
+}
+#item3{
+    height: 350px;
+    width: 30%;
+    position: relative;
+}
+#item3:hover{
+    background-color: white;
+    border-radius: 25px;
+    box-shadow: 1px 3px 10px black;
+}
+#img1 {
+    height: 200px;
+    width: 90%;
+    background-image: url("https://c8.alamy.com/comp/2EKTM6Y/national-korean-restaurant-banner-with-traditional-food-of-korea-in-bowls-vector-hee-from-beef-fish-with-soy-sauce-starch-noodles-ribs-in-pot-of-r-2EKTM6Y.jpg"); /* Koriken - Korean & Ashttps://imgstaticcontent.lbb.in/lbbnew/wp-content/uploads/sites/7/2017/05/04100401/Koriken-01.jpgian */
+    background-repeat: no-repeat;
+    background-size: 100% 200px;
+    border-right: 15px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+#img2 {
+    height: 200px;
+    width: 90%;
+    background-image: url("https://logodix.com/logo/1134717.png"); /* Paradise - Indian Biryani */
+    background-repeat: no-repeat;
+    background-size: 100% 200px;
+    border-right: 15px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+#img3 {
+    height: 200px;
+    width: 90%;
+    background-image: url("https://tse2.mm.bing.net/th/id/OIP.e3cTAx5UTvitzDQhnPq2bQHaHV?rs=1&pid=ImgDetMain&o=7&rm=3"); /* Little Italy */
+    background-repeat: no-repeat;
+    background-size: 100% 200px;
+    border-right: 15px;
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+#content1, #content2, #content3 {
+    height: 100px;
+    width: 90%;
+    background-color: transparent;
+    position: absolute;
+    bottom: 15px;
+    left: 5%;
+    text-align: left;
+}
+#content1 .rating, #content2 .rating, #content3 .rating,
+#content1 h5, #content2 h5, #content3 h5,
+#content1 p, #content2 p, #content3 p {
+    text-align: left;
+    margin-left: 0;
+}

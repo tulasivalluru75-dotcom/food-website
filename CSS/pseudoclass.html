@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Coding Classes for Women</title>
+
+  <style>
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #fff;
+      color: #222;
+      margin: 30px;
+      line-height: 1.6;
+    }
+
+    h2 {
+      color: darkgreen;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    .highlight {
+      color: orange;
+      font-weight: bold;
+    }
+
+    .bold-blue {
+      color: #0066cc;
+      font-weight: bold;
+    }
+
+    em {
+      color: darkorange;
+      font-style: italic;
+    }
+
+    ul {
+      list-style-type: disc;
+      margin-left: 20px;
+    }
+
+    a {
+      color: #0047ab;
+      text-decoration: none;
+    }
+
+    body > table {
+      width: 50%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      margin-bottom: 20px;
+    }
+
+    table > tr > th,
+    table tr > th {
+      border: 1px solid #999;
+      padding: 8px;
+      text-align: left;
+      background-color: #e8f5e9;
+    }
+
+    table td {
+      border: 1px solid #999;
+      padding: 8px;
+      text-align: left;
+    }
+
+    form {
+      background-color: #f5f5f5;
+      padding: 15px;
+      width: 300px;
+      border-radius: 8px;
+      border: 1px solid #ddd;
+    }
+
+    form > fieldset {
+      border: 1px solid #ccc;
+      padding: 8px;
+    }
+
+    form input[type="text"],
+    form input[type="email"],
+    form textarea,
+    form select {
+      width: 95%;
+      padding: 5px;
+      margin-top: 5px;
+      border: 1px solid #aaa;
+      border-radius: 4px;
+    }
+
+    form input[type="submit"] {
+      background-color: darkgreen;
+      color: white;
+      padding: 8px 15px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .social a {
+      color: #1a0dab;
+    }
+
+    form + p {
+      margin-top: 20px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h2>About</h2>
+  <p>
+    It can be intimidating for women to learn and ask questions when they are in an 
+    <span class="highlight">extreme minority</span>. While open and welcoming, today's budding developer 
+    community is up to <span class="bold-blue">91% male</span>. If we can empower more females with the 
+    confidence in their technological capabilities 
+    <em>we can begin to change this landscape.</em>
+  </p>
+
+  <h2>Our Locations</h2>
+  <ul>
+    <li><b>USA</b>
+      <ul>
+        <li><a href="#">New York</a></li>
+        <li><a href="#">Columbus</a></li>
+        <li><a href="#">Austin</a></li>
+        <li><a href="#">Philly</a></li>
+      </ul>
+    </li>
+    <li><b>World</b>
+      <ul>
+        <li><a href="#">Ottawa</a></li>
+        <li><a href="#">Sydney</a></li>
+      </ul>
+    </li>
+  </ul>
+
+  <h2>Upcoming Classes</h2>
+  <table>
+    <tr>
+      <th>Location</th>
+      <th>Topic</th>
+    </tr>
+    <tr>
+      <td><a href="#">New York</a></td>
+      <td>JavaScript & jQuery</td>
+    </tr>
+    <tr>
+      <td><a href="#">San Francisco</a></td>
+      <td>HTML & CSS</td>
+    </tr>
+  </table>
+
+  <h2>Sign Up!</h2>
+  <form>
+    <label>Name:</label>
+    <input type="text" name="name"><br><br>
+
+    <label>Email:</label>
+    <input type="email" name="email"><br><br>
+
+    <label>Location:</label>
+    <select name="location">
+      <option>San Francisco</option>
+      <option>New York</option>
+      <option>Columbus</option>
+      <option>Austin</option>
+      <option>Philly</option>
+      <option>Ottawa</option>
+      <option>Sydney</option>
+    </select><br><br>
+
+    <fieldset>
+      <legend>Gender:</legend>
+      <label><input type="radio" name="gender" value="female"> Female</label>
+      <label><input type="radio" name="gender" value="male"> Male</label>
+    </fieldset><br>
+
+    <label>Experience:</label><br>
+    <textarea rows="3" cols="30"></textarea><br><br>
+
+    <input type="submit" value="Sign Up">
+  </form>
+
+  <p class="social">
+    <a href="#">Twitter</a>| 
+    <a href="#">Facebook</a>|  
+    <a href="#">Flickr</a>
+  </p>
+</body>
+</html>

@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-Book Landing Page</title>
+    <style>
+        :root {
+            --color-primary: #2563eb;
+            --color-primary-hover: #1d4ed8;
+            --color-text: #1f2937;
+            --color-text-light: #6b7280;
+            --color-bg: #ffffff;
+            --color-bg-alt: #f9fafb;
+            --color-border: #e5e7eb;
+            --font-primary: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-primary);
+            color: var(--color-text);
+            line-height: 1.6;
+            background: var(--color-bg);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .hero .price {
+            font-size: 2rem;
+            font-weight: bold;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background: #fff;
+            color: #667eea;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .hero small {
+            display: block;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+
+        /* About Section */
+        .about {
+            padding: 80px 20px;
+            background: var(--color-bg);
+        }
+
+        .about h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .about-text p {
+            margin-bottom: 20px;
+            color: var(--color-text-light);
+            line-height: 1.8;
+        }
+
+        /* Features Section */
+        .features {
+            padding: 80px 20px;
+            background: var(--color-bg-alt);
+        }
+
+        .features h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+
+        .feature-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 10px;
+            color: var(--color-primary);
+        }
+
+        /* Chapter Preview */
+        .chapter-preview {
+            padding: 80px 20px;
+            background: var(--color-bg);
+        }
+
+        .chapter-preview h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .chapter-content {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .chapter-content h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--color-primary);
+        }
+
+        .chapter-content p {
+            color: var(--color-text-light);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .chapter-stats {
+            display: flex;
+            justify-content: center;
+            gap: 60px;
+            margin-top: 40px;
+            padding: 40px;
+            background: var(--color-bg-alt);
+            border-radius: 12px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat h4 {
+            font-size: 3rem;
+            color: var(--color-primary);
+            margin-bottom: 10px;
+        }
+
+        .stat p {
+            color: var(--color-text-light);
+            font-size: 1.1rem;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            padding: 80px 20px;
+            background: var(--color-bg-alt);
+        }
+
+        .testimonials h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+        }
+
+        .testimonial p {
+            color: var(--color-text-light);
+            margin-bottom: 15px;
+            font-style: italic;
+        }
+
+        .testimonial .author {
+            font-weight: 600;
+            color: var(--color-text);
+            font-style: normal;
+        }
+
+        /* Author Section */
+        .author {
+            padding: 80px 20px;
+            background: var(--color-bg);
+        }
+
+        .author h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .author-content {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            gap: 40px;
+            max-width: 1000px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        .author-image {
+            width: 100%;
+            aspect-ratio: 1;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .author-bio p {
+            color: var(--color-text-light);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        /* Other Books */
+        .other-books {
+            padding: 80px 20px;
+            background: var(--color-bg-alt);
+        }
+
+        .other-books h2 {
+            font-size: 2.5rem;
+            margin-bottom: 50px;
+            text-align: center;
+        }
+
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 30px;
+        }
+
+        .book-card {
+            text-align: center;
+        }
+
+        .book-cover {
+            width: 100%;
+            aspect-ratio: 2/3;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            border-radius: 8px;
+            margin-bottom: 15px;
+            transition: transform 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+
+        .book-cover img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .book-card:hover .book-cover {
+            transform: scale(1.05);
+        }
+
+        .book-card h3 {
+            font-size: 1.1rem;
+            color: var(--color-text);
+        }
+
+        /* Newsletter Section */
+        .newsletter {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+        }
+
+        .newsletter h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+
+        .newsletter p {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .newsletter-form {
+            max-width: 500px;
+            margin: 0 auto;
+            display: flex;
+            gap: 10px;
+        }
+
+        .newsletter-form input {
+            flex: 1;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+        }
+
+        .newsletter-form button {
+            padding: 15px 30px;
+            background: #1f2937;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        .newsletter-form button:hover {
+            background: #374151;
+        }
+
+        /* Footer */
+        footer {
+            padding: 40px 20px;
+            background: #1f2937;
+            color: white;
+            text-align: center;
+        }
+
+        footer p {
+            opacity: 0.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .about-content,
+            .author-content {
+                grid-template-columns: 1fr;
+            }
+
+            .features-grid,
+            .books-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .testimonial-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .chapter-stats {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .newsletter-form {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>e-Book Landing</h1>
+            <p>Discover the ultimate guide to creative excellence and artistic mastery</p>
+            <div class="price">$14.99 for a limited time only</div>
+            <a href="#" class="btn">Purchase Now</a>
+            <small>*By purchasing you agree to the Terms &amp; Conditions</small>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <h2>About The Book</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>This comprehensive guide takes you on a journey through the fundamentals of creative thinking and artistic expression. Written for both beginners and experienced practitioners, it provides practical insights and actionable techniques.</p>
+                    <p>Discover proven methods to enhance your creative process, overcome artistic blocks, and develop a unique style that sets your work apart from others.</p>
+                </div>
+                <div class="about-text">
+                    <p>Each chapter builds upon the previous one, creating a cohesive learning experience that transforms your approach to creative work. From foundational principles to advanced techniques, this book covers everything you need.</p>
+                    <p>With real-world examples, practical exercises, and expert insights, you'll gain the confidence to pursue your creative vision with clarity and purpose.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2>What's Inside</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <h3>Creative Foundations</h3>
+                    <p>Master the essential principles that form the basis of all creative work</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Practical Techniques</h3>
+                    <p>Learn actionable methods you can apply immediately to your projects</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Design Thinking</h3>
+                    <p>Develop a systematic approach to solving creative challenges</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Style Development</h3>
+                    <p>Cultivate your unique artistic voice and signature style</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Professional Workflow</h3>
+                    <p>Optimize your creative process for maximum efficiency</p>
+                </div>
+                <div class="feature-card">
+                    <h3>Career Growth</h3>
+                    <p>Build a sustainable creative career with proven strategies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chapter Preview -->
+    <section class="chapter-preview">
+        <div class="container">
+            <h2>Chapter Preview</h2>
+            <div class="chapter-content">
+                <h3>Chapter 1: Foundations of Creative Excellence</h3>
+                <p>Begin your journey with a solid understanding of what drives creative innovation. This opening chapter explores the fundamental principles that every successful creative professional must master.</p>
+                <p>Learn how to cultivate the right mindset, develop productive habits, and create an environment that nurtures your creative potential. We'll examine case studies of renowned artists and designers who have transformed their craft through dedicated practice and thoughtful approach.</p>
+                <p>You'll discover practical exercises designed to strengthen your creative muscles and build confidence in your abilities. Each lesson is crafted to provide immediate value while laying the groundwork for advanced techniques covered in later chapters.</p>
+                <div class="chapter-stats">
+                    <div class="stat">
+                        <h4>12</h4>
+                        <p>Chapters</p>
+                    </div>
+                    <div class="stat">
+                        <h4>250+</h4>
+                        <p>Pages</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+        <div class="container">
+            <h2>What Readers Say</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <p>"This book completely transformed my approach to creative work. The practical insights and actionable techniques have made a measurable difference in my projects."</p>
+                    <p class="author">— Sarah Johnson, Designer</p>
+                </div>
+                <div class="testimonial">
+                    <p>"An essential resource for anyone serious about developing their creative skills. Clear, comprehensive, and incredibly useful from start to finish."</p>
+                    <p class="author">— Michael Chen, Artist</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Author Section -->
+    <section class="author">
+        <div class="container">
+            <h2>About the Author</h2>
+            <div class="author-content">
+                <div class="author-image">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop" alt="Author portrait">
+                </div>
+                <div class="author-bio">
+                    <p>With over 15 years of experience in creative fields, the author brings a wealth of practical knowledge and real-world insights to this comprehensive guide.</p>
+                    <p>Having worked with leading brands and taught thousands of students, they understand what it takes to succeed in today's competitive creative landscape.</p>
+                    <p>Their unique approach combines traditional artistic principles with modern techniques, creating a methodology that resonates with both beginners and experienced professionals.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Other Books -->
+    <section class="other-books">
+        <div class="container">
+            <h2>Other Books</h2>
+            <div class="books-grid">
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=300&h=450&fit=crop" alt="Creative Life book cover">
+                    </div>
+                    <h3>Creative Life</h3>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?w=300&h=450&fit=crop" alt="Design Principles book cover">
+                    </div>
+                    <h3>Design Principles</h3>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=300&h=450&fit=crop" alt="Ethics of Art book cover">
+                    </div>
+                    <h3>Ethics of Art</h3>
+                </div>
+                <div class="book-card">
+                    <div class="book-cover">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=300&h=450&fit=crop" alt="Modern Design book cover">
+                    </div>
+                    <h3>Modern Design</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Get 10% Discount on Books</h2>
+            <p>Subscribe to our newsletter for exclusive offers and creative insights</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 eBook Landing. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

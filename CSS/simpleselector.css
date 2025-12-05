@@ -1,0 +1,28 @@
+main{
+    color: pink;
+    background-color: palevioletred;
+}
+
+#a{
+    background-color: azure;
+    color: blueviolet;
+}
+.div{
+    background-color: antiquewhite;
+    color: black;
+}
+nav{
+    color: red;
+}
+#a,div,main{
+    color: bisque;
+    background-color: bisque;
+}
+*{
+    background-color: rgb(161, 102, 13);
+    font-size: 20px;
+}
+#a{
+    background-color: powderblue;
+    font-size: 12px;
+}

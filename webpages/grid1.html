@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grid-main1 {
+            height: 100vh;
+            width: 95vw;
+            background-color: aliceblue;
+            display: grid;
+            grid-template-columns: 25% 25% 25% 25%;
+            grid-template-rows: 300px 250px 250px;
+            color: chocolate;
+            gap: 5px;
+            padding: 10px;
+        }
+        #main2 {
+            height: 100vh;
+            width: 100vw;
+            background-color: palegreen;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .items {
+            background-color: aqua;
+            border: 2px solid purple;
+        }
+
+        #grid-items1 {
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+        #grid-items2{
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+        #grid-items4{
+            grid-column-start: 3;
+            grid-column-end: 4;
+             grid-row-start: 1;
+            grid-row-end: 2;
+        }
+         #grid-items3{
+            grid-column-start: 4;
+            grid-column-end: 5;
+             grid-row-start: 1;
+            grid-row-end: 2;
+        }
+         #grid-items5{
+            grid-column-start: 1;
+            grid-column-end: 2;
+             grid-row-start: 2;
+            grid-row-end: 3;
+        }
+         #grid-items6{
+            grid-column-start: 1;
+            grid-column-end: 2;
+             grid-row-start: 2;
+            grid-row-end: 3;
+        }
+         #grid-items7{
+            grid-column-start: 1;
+            grid-column-end: 2;
+             grid-row-start: 2;
+            grid-row-end: 3;
+        }
+    </style>
+</head>
+<body>
+    <div id="#grid-main1">
+        <div id="main2">
+            <div id="grid-items1" class="items">grid-box1</div>
+            <div id="grid-items2" class="items">grid-box2</div>
+            <div id="grid-items3" class="items">grid-box3</div>
+            <div id="grid-items4" class="items">grid-box4</div>
+            <div id="grid-items5" class="items">grid-box5</div>
+            <div id="grid-items6" class="items">grid-box6</div>
+            <div id="grid-items7" class="items">grid-box7</div>
+        </div>
+    </div>
+</body>
+
+</html>

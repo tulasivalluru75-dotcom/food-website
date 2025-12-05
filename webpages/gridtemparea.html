@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grid-container {
+            height: 70vh;
+            width: 100%;
+            display: grid;
+            text-align: center;
+            background-color: palevioletred;
+            border: 1px dashed black;
+            grid-template-areas: "hdr hdr hdr"
+                "asd1 asd2 asd3"
+                "sec1 sec1 sec2"
+                "ds1  ds1  ds1"
+                "ftr  ftr  ftr";
+        }
+
+        .items {
+            background-color: palegreen;
+            border: 1px solid black;
+        }
+
+        #grid-items1 {
+            grid-area: hdr;
+            display: grid;
+            grid-template-areas: "h1 h2 h3 ";
+        }
+        .items1{
+            border: 1px solid black;
+        }
+        #ha1{
+            grid-area: h1;
+            background-color: peachpuff;
+        }
+        #ha2{
+            grid-area: h2;
+            background-color: blanchedalmond;
+        }
+        #ha3{
+            grid-area: h3;
+            background-color: rgb(203, 117, 5);
+        }
+
+        #grid-items2 {
+            grid-area: ds1;
+        }
+
+        #grid-items3 {
+            grid-area: asd1;
+        }
+
+        #grid-items4 {
+            grid-area: asd2;
+        }
+
+        #grid-items5 {
+            grid-area: asd3;
+            display: grid;
+            grid-template-areas: "h1 h3"
+                                 "h2 h6"
+                                 "h4 h5";
+        }
+        .items5{
+            border: 1px solid black;
+        }
+        #h1{
+            grid-area: h1;
+             background-color: rebeccapurple;
+        }
+        #h2{
+            grid-area: h3;
+            background-color: aliceblue;
+        }
+        #h3{
+            grid-area: h2;
+            background-color: plum;
+        }
+        #h4{
+            grid-area: h5;
+            background-color: blanchedalmond;
+        }
+        #h5{
+            grid-area: h6;
+            background-color: dodgerblue;
+        }
+        #h6{
+            grid-area: h4;
+             background-color: rgb(53, 223, 78);
+        }
+
+        #grid-items6 {
+            grid-area: sec1;
+        }
+
+        #grid-items7 {
+            grid-area: sec2;
+        }
+
+        #grid-items8 {
+            grid-area: ftr;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="grid-container">
+        <div id="grid-items1" class="items">
+            <div id="ha1" class="items1">b1</div>
+            <div id="ha2" class="items1">b2</div>
+            <div id="ha3" class="items1">b3</div>
+        </div>
+        <div id="grid-items2" class="items">grid-box2</div>
+        <div id="grid-items3" class="items">grid-box3</div>
+        <div id="grid-items4" class="items">grid-box4</div>
+        <div id="grid-items5" class="items">
+            <div id="h1" class="item5">h1</div>
+            <div id="h2" class="item5">h2</div>
+            <div id="h3" class="item5">h3</div>
+            <div id="h4" class="item5">h4</div>
+            <div id="h5" class="item5">h5</div>
+            <div id="h6" class="item5">h6</div>
+        </div>
+        <div id="grid-items6" class="items">grid-box6</div>
+        <div id="grid-items7" class="items">grid-box7</div>
+        <div id="grid-items8" class="items">grid-box8</div>
+    </div>
+</body>
+
+</html>

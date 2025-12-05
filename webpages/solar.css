@@ -1,0 +1,239 @@
+body{
+    height: 200vh;
+    background-image: url("./image/star.jpg");
+    background-size: contain;
+    /* background-repeat: no-repeat; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+     #sun{
+            height: 40px;
+            width: 40px;
+            border-radius: 50%;
+            background-image: radial-gradient(yellow, orange,red);
+            box-shadow: 0px 0px 10px orange;
+        }
+        #planet1{
+            height: 450px;
+            width: 450px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+            animation-name: pl1;
+            animation-duration: 200s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        @keyframes pl1{
+            100%{
+            transform: rotate(360deg);
+        }}
+
+        #neptune{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute; 
+            top:-10px;
+        }
+         #planet2{
+            height: 400px;
+            width: 400px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+      animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }       
+ #uranus{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute; 
+            top:-10px;
+        }
+         #planet3{
+            height: 350px;
+            width: 350px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+#saturn{
+             height: 30px;
+            width: 40px;
+            border-radius: 50%;
+            position: absolute; 
+            top:-10px;
+        }
+         #planet4{
+            height: 350px;
+            width: 350px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+       animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        #jupiter{
+             height: 30px;
+            width: 30px;
+            border-radius: 50%;
+            position: absolute;
+            top:-10px; 
+        }
+#saturn{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute; 
+            top:-10px;
+        }
+         #planet4{
+            height: 300px;
+            width: 300px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+       animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        #jupiter{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute;
+            top:-10px; 
+        }
+#planet5{
+            height: 250px;
+            width: 250px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+       animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        #mars{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute; 
+            top:-10px;
+        }
+#planet6{
+            height: 200px;
+            width: 200px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+        animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+#earth{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute; 
+            top:-10px;
+        }
+         #planet7{
+            height: 150px;
+            width: 150px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+       animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+#venus{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute;
+            top:-10px; 
+        }
+         #planet8{
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+       animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        #mercury{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute; 
+            top:-10px;
+        }
+/* #planet9{
+            height: 100px;
+            width: 100px;
+            border-radius: 50%;
+            border: 1px white solid ;
+            position: relative;
+             display: flex;
+            align-items: center;
+            justify-content: center;
+       animation-name: pl1;
+            animation-duration: 20s;
+            animation-iteration-count: infinite;
+            animation-timing-function: linear;
+        }
+        #moon{
+             height: 20px;
+            width: 20px;
+            border-radius: 50%;
+            position: absolute; 
+            top:-10px;
+        } */

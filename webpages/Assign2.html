@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        main {
+            height: 100vh;
+            width: 100vw;
+            background-image: linear-gradient(to top right, rgb(225, 12, 48), rgb(220, 220, 168), hotpink);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            height: 100px;
+            align-items: center;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        nav>div:nth-child(2) {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 600px;
+            font-size: 25px;
+        }
+
+        nav>div:nth-child(1) {
+            font-size: 30px;
+            font-weight: bolder;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        main>div>img {
+            border-radius: 50%;
+            height: 500px;
+            width: 500px;
+            position: absolute;
+            right: 200px;
+            top: 200px;
+        }
+
+        main>div>button {
+            padding: 13px 70px;
+            position: absolute;
+            bottom: 300%;
+            left: 100px;
+            background-image: linear-gradient(to right, rgb(118, 174, 28), rgb(58, 58, 108), yellow);
+            border: none;
+        }
+
+        h1 {
+            font-size: 28px;
+            width: 700px;
+            text-align: right;
+            position: absolute;
+            left: 80px;
+            top: 250px;
+        }
+
+        p {
+            width: 700px;
+            text-align: left;
+            position: absolute;
+            left: 80px;
+            top: 330px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div>Biryani</div>
+            <div>
+                <li><a href="">Home</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">About us</a></li>
+                <li><a href="">Help</a></li>
+                <i class="fa-solid fa-magnifying-glass-plus fa-xs" style="color: #de0da6;"></i>
+            </div>
+        </nav>
+        <div>
+            <img src="https://www.indianhealthyrecipes.com/wp-content/uploads/2019/02/chicken-biryani-recipe.jpg"
+                alt="">
+        </div>
+        <div>
+            <h1>“Biryani is not just a dish; it's a celebration on a plate.”</h1>
+            <p>Biryani is one of the most popular rice dishes & traditionally it is cooked adapting the process of dum
+                pukht, meaning “steam cooked over low fire”. The traditional process of Chicken Biryani starts by
+                marinating meat in yogurt along with spices and herbs. The raw/uncooked marinated meat is layered at the
+                bottom of a wide pot followed by another layer of par cooked basmati rice, herbs, saffron infused milk,
+                fried onions and ghee or attar (edible essential oil).</p>
+                <button>Click</button>
+        </div>
+    </main>
+</body>
+
+</html>

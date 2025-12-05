@@ -1,0 +1,391 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=<device-width>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body >
+    <center>
+        <h1>STUDENT REGISTRATION FORM </h1>
+    </center>
+    <hr>
+    <form action="" method="post">
+        <fieldset>
+            <center>
+           <table bgcolor="pink">
+            <tr>
+                <td>
+                    <label for="user">First Name</label>
+                </td>
+                <td>
+                    <input type="text" id="user" name="username" placeholder="First Name" required>(maximum 30char A-Z and a-z)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="lname">Last Name</label>
+                </td>
+                <td>
+                    <input type="text" id="lname" name="lastname" placeholder="lastname" required>(maximum 30char A-Z and a-z)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="date" >Date-Of-Birth</label>
+                </td>
+                <td>
+                    <input type="date" id="date" name="Date-Of-Birth" placeholder="birth" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="mail">E-mail</label>
+                </td>
+                <td>
+                    <input type="email" id="mail" name="email" placeholder="mailid" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="phone">Phone no</label>
+                </td>
+                <td>
+                    <input type="number" id="phone" name="nor" placeholder="phone num" required>(10 digit Phone Number)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="gender">Gender</label>
+                </td>
+                <td>
+                    <input type="radio" id="gender" name="gender">male
+                    <input type="radio" id="gender" name="gender">female
+                    <input type="radio" id="gender" name="gender">other
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="">Address</label>
+                </td>
+                <td>
+                    <textarea name="" id=""></textarea>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="city">City</label>
+                </td>
+                <td>
+                    <input type="text" id="city" name="cities" placeholder="place" required>(Maximum 30char a-z and A-Z)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="code">Pin-Code</label>
+                </td>
+                <td>
+                    <input type="Number" id="code" name="Pin-Code" placeholder="Pin-Code" required>(6 digit Number)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="state">State</label>
+                </td>
+                <td>
+                    <input type="text" id="state" name="STATE" placeholder="states" required>(Maximum 30char a-z and A-Z)
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Country">Country</label>
+                </td>
+                <td>
+                    <input type="text" id="country" name="country" placeholder="india" required>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Hobby">Hobbies</label>
+                </td>
+                <td>
+                    <input type="checkbox" id="Hobby" name="Hobbies">Drawing
+                    <input type="checkbox" id="Hobby" name="Hobbies">Signing
+                    <input type="checkbox" id="Hobby" name="Hobbies">Dancing
+                    <input type="checkbox" id="Hobby" name="Hobbies">Sketching
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="studies">Qualification</label>
+                </td>
+                <td>
+                    <table>
+                        <thead>
+                            <tr>
+                            <th>SI.no</th>
+                            <th>Examination</th>
+                            <th>Board</th>
+                            <th>Percentage</th>
+                            <th>Year of Passing</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>01</td>
+                                <td>class X</td>
+                                <td>
+                                    <input type="text"name="date" id="date">
+                                </td>
+                                <td><input type="text"name="date" id="date"></td>
+                                <td><input type="text"name="date" id="date"></td>
+                            </tr>
+                            <tr>
+                                <td>02</td>
+                                <td>class XII</td>
+                                <td><input type="text"name="date" id="date"></td>
+                                <td><input type="text"name="date" id="date"></td>
+                                <td><input type="text"name="date" id="date"></td>
+                            </tr>
+                            <tr>
+                                <td>03</td>
+                                <td>Graduation</td>
+                                <td><input type="text"name="date" id="date"></td>
+                                <td><input type="text"name="date" id="date"></td>
+                                <td><input type="text"name="date" id="date"></td>
+                            </tr>
+                            <tr>
+                                <td>04</td>
+                                <td>Masters</td>
+                                <td><input type="text"name="date" id="date"></td>
+                                <td><input type="text"name="date" id="date"></td>
+                                <td><input type="text"name="date" id="date"></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <label for="Courses">Courses Applied For</label>
+                </td>
+                <td>
+                    <input type="radio" id="Courses" name="Courses">BCA
+                    <input type="radio" id="Courses" name="Courses">B.Com
+                    <input type="radio" id="Courses" name="Courses">BE
+                    <input type="radio" id="Courses" name="Courses">B.A
+                </td>
+            </tr>
+            </tr>
+           
+            <tr>
+                <td>
+                    <center><input type="button" value="Submit"></center>
+                </td>
+                
+                <td>
+                    <center><input type="button" value="Reset"></center>
+                </td>
+            </tr>
+           </table>
+           </center>
+        </fieldset>
+    </form>
+    
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffe6f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        h1 {
+            color: #99004d;
+            text-align: center;
+        }
+        form {
+            background-color: pink;
+            padding: 20px;
+            border: 2px solid #99004d;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            max-width: 800px;
+            width: 100%;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        td {
+            padding: 8px;
+        }
+        input[type=text], input[type=email], input[type=number], input[type=date], textarea {
+            width: 95%;
+            padding: 5px;
+        }
+        textarea {
+            height: 60px;
+        }
+        input[type=submit], input[type=reset] {
+            padding: 8px 20px;
+            margin: 5px;
+            background-color: #99004d;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+        input[type=submit]:hover, input[type=reset]:hover {
+            background-color: #660033;
+        }
+        fieldset {
+            border: 2px solid #99004d;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+    <form action="#" method="post">
+        <h1>EMPLOYEE REGISTRATION FORM</h1>
+        <fieldset>
+            <table>
+                <tr>
+                    <td><label for="empid">Employee ID</label></td>
+                    <td><input type="text" id="empid" name="empid" maxlength="10" required></td>
+                </tr>
+                <tr>
+                    <td><label for="fname">First Name</label></td>
+                    <td><input type="text" id="fname" name="fname" maxlength="30" required></td>
+                </tr>
+                <tr>
+                    <td><label for="lname">Last Name</label></td>
+                    <td><input type="text" id="lname" name="lname" maxlength="30" required></td>
+                </tr>
+                <tr>
+                    <td><label for="dob">Date of Birth</label></td>
+                    <td><input type="date" id="dob" name="dob" required></td>
+                </tr>
+                <tr>
+                    <td><label for="email">E-mail</label></td>
+                    <td><input type="email" id="email" name="email" required></td>
+                </tr>
+                <tr>
+                    <td><label for="phone">Phone No</label></td>
+                    <td><input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required></td>
+                </tr>
+                <tr>
+                    <td>Gender</td>
+                    <td>
+                        <input type="radio" id="male" name="gender" value="male" required> Male
+                        <input type="radio" id="female" name="gender" value="female"> Female
+                        <input type="radio" id="other" name="gender" value="other"> Other
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="address">Address</label></td>
+                    <td><textarea id="address" name="address" required></textarea></td>
+                </tr>
+                <tr>
+                    <td><label for="city">City</label></td>
+                    <td><input type="text" id="city" name="city" maxlength="30" required></td>
+                </tr>
+                <tr>
+                    <td><label for="pincode">Pin-Code</label></td>
+                    <td><input type="text" id="pincode" name="pincode" pattern="[0-9]{6}" required></td>
+                </tr>
+                <tr>
+                    <td><label for="state">State</label></td>
+                    <td><input type="text" id="state" name="state" maxlength="30" required></td>
+                </tr>
+                <tr>
+                    <td><label for="country">Country</label></td>
+                    <td><input type="text" id="country" name="country" value="India" required></td>
+                </tr>
+                <tr>
+                    <td><label for="department">Department</label></td>
+                    <td><input type="text" id="department" name="department" required></td>
+                </tr>
+                <tr>
+                    <td><label for="designation">Designation</label></td>
+                    <td><input type="text" id="designation" name="designation" required></td>
+                </tr>
+                <tr>
+                    <td>Hobbies</td>
+                    <td>
+                        <input type="checkbox" name="hobbies" value="Reading"> Reading
+                        <input type="checkbox" name="hobbies" value="Traveling"> Traveling
+                        <input type="checkbox" name="hobbies" value="Gaming"> Gaming
+                        <input type="checkbox" name="hobbies" value="Sports"> Sports
+                    </td>
+                </tr>
+                <tr>
+                    <td>Education</td>
+                    <td>
+                        <table border="1" cellpadding="5" style="width:100%">
+                            <thead>
+                                <tr>
+                                    <th>SI.no</th>
+                                    <th>Degree</th>
+                                    <th>University/Board</th>
+                                    <th>Percentage</th>
+                                    <th>Year of Passing</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>01</td>
+                                    <td>High School</td>
+                                    <td><input type="text" name="board_highschool"></td>
+                                    <td><input type="text" name="percentage_highschool"></td>
+                                    <td><input type="text" name="year_highschool"></td>
+                                </tr>
+                                <tr>
+                                    <td>02</td>
+                                    <td>Intermediate</td>
+                                    <td><input type="text" name="board_intermediate"></td>
+                                    <td><input type="text" name="percentage_intermediate"></td>
+                                    <td><input type="text" name="year_intermediate"></td>
+                                </tr>
+                                <tr>
+                                    <td>03</td>
+                                    <td>Graduation</td>
+                                    <td><input type="text" name="board_grad"></td>
+                                    <td><input type="text" name="percentage_grad"></td>
+                                    <td><input type="text" name="year_grad"></td>
+                                </tr>
+                                <tr>
+                                    <td>04</td>
+                                    <td>Masters</td>
+                                    <td><input type="text" name="board_masters"></td>
+                                    <td><input type="text" name="percentage_masters"></td>
+                                    <td><input type="text" name="year_masters"></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Submit">
+                        <input type="reset" value="Reset">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+</body>
+</html>

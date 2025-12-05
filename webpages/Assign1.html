@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        main{
+            height: 100vh;
+            width: 100vw;
+            background-image:linear-gradient(to top right,pink,yellow,hotpink);
+        }
+        nav{
+            display: flex;
+            justify-content: space-around;
+            height: 100px;
+            align-items: center;
+        }
+        a{
+            text-decoration: none;
+        }
+        li{
+            list-style: none;
+        }
+        nav>div:nth-child(2){
+            display:flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 600px;
+            font-size: 25px;
+        }
+        nav>div:nth-child(1){
+            font-size: 30px;
+            font-weight: bolder;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+        main>div>img{
+            border-radius: 50%;
+            height: 500px;
+            width: 500px;
+            position: absolute;
+            right: 200px;
+            top: 200px;
+        }
+        main>div>button{
+            padding: 13px 70px;
+            position: absolute;
+            bottom: 300%;
+            left: 100px;
+            background-image: linear-gradient(to right, peru,blue);
+            border: none;
+        }
+        h1{
+            font-size: 28px;
+            width: 700px;
+            text-align: right;
+            position: absolute;
+            left: 80px;
+            top: 250px;
+        }
+        p{
+            width: 700px;
+            text-align: left;
+            position: absolute;
+            left: 80px;
+            top: 330px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <nav>
+            <div>
+                <li><a href="">SAMOSA</a></li>
+            </div>
+            <div>
+                <li><a href="">Home</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">About us</a></li>
+                <li><a href="">Help</a></li>
+                <i class="fa-solid fa-magnifying-glass fa-beat fa-2xs"></i>
+            </div>
+            </nav>
+            <div>
+                <img src="https://wallpaperaccess.com/full/1317096.jpg" alt="">
+            </div>
+            <div>
+                <h1>"Happiness is a hot plate of SAMOSAS and chai on a rainy day."</h1>
+                <p>A samosa is a popular fried or baked pastry originating from South Asia, typically filled with a
+                    savory mixture of spiced potatoes, peas, and onions, though variations may include meat or fish. The
+                    pastry is often triangular in shape and is enjoyed as a snack or appetizer, particularly in
+                    countries like India, Pakistan, and Bangladesh. Samosas are not only a culinary delight but also
+                    hold cultural significance, often served during festivals and gatherings.</p>
+                    <button>Click</button>
+            </div>
+    </main>
+</body>
+
+</html>

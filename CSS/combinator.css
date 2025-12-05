@@ -1,0 +1,8 @@
+header h1{
+    color: antiquewhite;
+    background-color: aquamarine;
+}
+header>h1{
+    color: palevioletred;
+    background-color: aquamarine;
+}

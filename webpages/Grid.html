@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grid-container {
+            height: 90vh;
+            width: 90vw;
+            background-color: palevioletred;
+            display: grid;
+            grid-template-columns: 55% 43%;
+            grid-template-rows: 110px 100px 130px 200px 100px;
+            color: papayawhip;
+            gap: 5px 15px;
+        }
+
+        #flex-container {
+            height: 100vh;
+            width: 100vw;
+            background-color: bisque;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .items {
+            background-color: lightblue;
+            border: 2px solid magenta;
+        }
+
+        #grid-items1 {
+            text-align: center;
+            color: black;
+            grid-column-start: 1;
+            grid-column-end: 3;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+
+        #grid-items4 {
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 2;
+            grid-row-end: 4;
+            background-image: url("https://cdn.pixabay.com/photo/2025/10/12/09/50/cow-9889436_1280.jpg");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items2 {
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 4;
+            grid-row-end: 5;
+        }
+
+        #grid-items3 {
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 4;
+            grid-row-end: 5;
+        }
+
+        #grid-items7 {
+            grid-column-start: 1;
+            grid-column-end: 3;
+            grid-row-start: 5;
+            grid-row-end: 6;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- div#flex-ontainer>div#grid-container>div#grid-items$.items{grid-box$}*7 -->
+    <div id="flex-container">
+        <div id="grid-container">
+            <div id="grid-items1" class="items">EARTH MOTHER</div>
+            <div id="grid-items2" class="items">Gomatha, often translated as “Mother Cow” or “Earth Mother,” is a
+                revered figure in Hinduism, embodying motherhood, nourishment, and abundance. Representing the
+                embodiment of selfless giving, she is venerated not as a goddess in the strict sense of a deity with
+                independent power and a dedicated mythology, but rather as a symbol of divine qualities and a source of
+                sustenance for all beings. Gomatha is deeply intertwined with Hindu ethics and morality, particularly
+                concerning non-violence (Ahimsa) and the interconnectedness of all life. Her significance lies in her
+                practical role as a provider and her symbolic representation of dharma and the nurturing aspect of the
+                divine feminine. </div>
+            <div id="grid-items3" class="items">grid-box3</div>
+            <div id="grid-items4" class="items">grid-box4</div>
+            <div id="grid-items5" class="items">grid-box5</div>
+            <div id="grid-items6" class="items">grid-box6</div>
+            <div id="grid-items7" class="items">grid-box7</div>
+        </div>
+    </div>
+
+</body>
+
+</html>

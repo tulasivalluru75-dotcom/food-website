@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            background-color: aqua;
+        }
+
+        @media screen and (min-width:0px) and (max-width:576px) {
+            body {
+                background-color: aquamarine;
+            }
+        }
+
+        @media screen and (min-width:577px) and (max-width:992px) {
+            body {
+                background-color: blueviolet;
+            }
+        }
+
+        @media screen and (min-width:993) and (max-width:1024) {
+            body {
+                background-color: blueviolet;
+            }
+        }
+
+        @media screen and (min-width:1025) {
+            body {
+                background-color: pink;
+            }
+        }
+
+        @media screen and (orientation: landscape) {
+            body {
+                background-color: gold;
+            }
+        }
+
+        /* @media screen and (orientation: portrait) {
+            body{
+                background-color: black;
+            }
+        } */
+
+        body>div:nth-child(1) {
+            height: 500px;
+            width: 100%;
+            background-color: beige;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            color: whitesmoke;
+        }
+
+        div>div:nth-child(1) {
+            height: 300px;
+            width: 400px;
+            background-color: black;
+        }
+        body>div:nth-child(2){
+            height: 500px;
+            width: 100%;
+            background-color: beige;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+        }
+        div>div:nth-child(2){
+            height: 300px;
+            width: 400px;
+            background-color: black;
+        }
+        body>div:nth-child(3){
+            height: 500px;
+            width: 100%;
+            background-color: beige;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        div>div:nth-child(3){
+            height: 300px;
+            width: 400px;
+            background-color: black;
+        }
+
+        @media screen and(min-width:375) and (max-width:1024) {
+            body>div:nth-child(1){
+                flex-direction: column;
+                color: blue;
+                height: 1200px;
+                justify-content: space-around;
+                align-items: center;
+            }
+            body>div:nth-child(2){
+                flex-direction: column;
+                color: blue;
+                height: 1200px;
+                justify-content: space-around;
+                align-items: center;
+            } 
+        }
+    </style>
+</head>
+
+<body>
+    <div>
+        <div>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iure, quam quisquam molestias exercitationem,
+            fuga ea architecto aspernatur, sunt accusantium esse rerum dicta cupiditate aliquid ipsum error! Optio
+            voluptates architecto ipsa!</div>
+        <div>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iure, quam quisquam molestias exercitationem,
+            fuga ea architecto aspernatur, sunt accusantium esse rerum dicta cupiditate aliquid ipsum error! Optio
+            voluptates architecto ipsa!</div>
+        <div>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Iure, quam quisquam molestias exercitationem,
+            fuga ea architecto aspernatur, sunt accusantium esse rerum dicta cupiditate aliquid ipsum error! Optio
+            voluptates architecto ipsa!</div>
+    </div>
+</body>
+
+</html>

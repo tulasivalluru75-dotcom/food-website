@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        main {
+            height: 100vh;
+            width: 100vw;
+            background-image: linear-gradient(to bottom left, wheat, yellow, lightblue);
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-around;
+            height: 100px;
+            align-items: center;
+
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        li {
+            list-style: none;
+        }
+
+        nav>div:nth-child(2) {
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            width: 600px;
+            font-size: 25px;
+        }
+
+        nav>div:nth-child(1) {
+            font-size: 30px;
+            font-weight: bolder;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        main>div>img {
+            border-radius: 50%;
+            height: 500px;
+            width: 500px;
+            position: absolute;
+            right: 200px;
+            top: 200px;
+        }
+
+        nav li a {
+            color: firebrick;
+            /* text color for all menu items */
+            text-decoration: none;
+        }
+
+        main>div>button {
+            padding: 13px 70px;
+            position: fixed;
+            
+            bottom: 30px;
+          
+            left: 30px;
+           
+            background-image: linear-gradient(to right, yellow, orange);
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        h1 {
+            font-size: 28px;
+            width: 700px;
+            text-align: right;
+            position: absolute;
+            left: 1px;
+            top: 250px;
+        }
+
+        p {
+            width: 700px;
+            text-align: left;
+            position: absolute;
+            left: 80px;
+            top: 330px;
+            font-size: 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <nav>
+            <div>
+                <li><a href="">Rasgulla</a></li>
+            </div>
+            <div>
+                <li><a href="">Home</a></li>
+                <li><a href="">Service</a></li>
+                <li><a href="">About us</a></li>
+                <li><a href="">Help</a></li>
+                <i class="fa-solid fa-magnifying-glass fa-beat fa-2xs"></i>
+            </div>
+        </nav>
+        <div>
+            <img src="https://madhurasrecipe.com/wp-content/uploads/2023/10/Rasgulla-Featured-Image.jpg" alt="">
+        </div>
+        <div>
+            <h1>Rasgulla : " A syrup filled ball"</h1>
+            <p>Rasgulla is a soft and spongy Indian dessert made from chhena (cottage cheese) and semolina, cooked in
+                sugar syrup. This traditional sweet is especially popular in Bengal and Odisha and is now enjoyed
+                worldwide. Rasgulla in English is called “Cheese Ball in Sugar Syrup”. Keep reading more about
+                Rasgulla.Rasgulla in English simply means “Syrup-Filled Cottage Cheese Ball”. It is prepared by boiling
+                fresh chhena balls in sugar syrup until they become light, juicy, and spongy. The result is a
+                melt-in-mouth sweet with a delicate balance of sweetness and softness.</p>
+                <button>Buy</button>
+        </div>
+    </main>
+</body>
+
+</html>

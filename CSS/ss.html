@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Div Layout Example</title>
+  <style>
+    body {
+      background-color: hotpink;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+    }
+
+    #parent {
+      width: 90%;
+      max-width: 1000px;
+      background-color: peachpuff;
+      border-radius: 10px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+
+    .sub-parent {
+      background-color: gold;
+      border-radius: 10px;
+      display: flex;
+      padding: 20px;
+      justify-content: space-around;
+      align-items: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    .child {
+      height: 200px;
+      width: 200px;
+      background-color: floralwhite;
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: bold;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+      overflow: hidden;
+    }
+
+    .child img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .merged {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      height: 220px;
+      width: 500px;
+      background-color: lightgreen;
+      border-radius: 10px;
+      padding: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+    }
+
+    #sub-parent4 {
+      background-color: salmon;
+      display: flex;
+      justify-content: center;
+      gap: 30px;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    button {
+      padding: 10px 25px;
+      background-color: darkolivegreen;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: sienna;
+    }
+
+    @media (max-width: 700px) {
+      .sub-parent {
+        flex-direction: column;
+      }
+      .child,
+      .merged {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="parent">
+
+    <div class="sub-parent" id="sub-parent1">
+      <div class="child">
+        <img src="https://cdn.pixabay.com/photo/2025/06/03/12/55/sunset-9822833_1280.jpg" alt="Nature 1" />
+      </div>
+      <div class="child">Box-1</div>
+      <div class="child">Box-2</div>
+    </div>
+
+
+    <div class="sub-parent" id="sub-parent2">
+      <div class="merged">
+        <div class="child">
+          <img src="https://cdn.pixabay.com/photo/2025/09/19/05/48/mountain-range-9842371_1280.jpg" alt="Mountains" />
+        </div>
+        <div class="child">
+          <p style="padding:10px; font-size:14px; text-align:center;">
+            Philosophers, poets, and environmentalists have long turned to nature for insight and inspiration.
+          </p>
+        </div>
+      </div>
+      <div class="child">
+        <img src="https://cdn.pixabay.com/photo/2025/07/22/22/21/iceberg-9729318_1280.jpg" alt="Iceberg" />
+      </div>
+    </div>
+
+    <!-- Sub-parent 3 with 4 divs -->
+    <div class="sub-parent" id="sub-parent3">
+      <div class="child">
+        <img src="https://cdn.pixabay.com/photo/2025/06/04/12/00/forest-9823331_1280.jpg" alt="Forest" />
+      </div>
+      <div class="child">
+        <img src="https://cdn.pixabay.com/photo/2025/08/10/16/11/lake-9812142_1280.jpg" alt="Lake" />
+      </div>
+      <div class="child">
+        <img src="https://cdn.pixabay.com/photo/2025/05/23/07/55/beach-9802129_1280.jpg" alt="Beach" />
+      </div>
+      <div class="child">
+        <img src="https://cdn.pixabay.com/photo/2025/07/11/11/12/valley-9711121_1280.jpg" alt="Valley" />
+      </div>
+    </div>
+
+    <!-- Sub-parent 4 with buttons -->
+    <div class="sub-parent" id="sub-parent4">
+      <button>Click</button>
+      <button>Buy</button>
+      <button>Read More</button>
+    </div>
+  </div>
+</body>
+</html>

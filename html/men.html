@@ -1,0 +1,130 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menswear Collection</title>
+    <style>
+        /* CSS to arrange image groups horizontally */
+        .image-row {
+            display: flex; /* Enables Flexbox layout */
+            justify-content: space-around; /* Evenly distributes space around the items */
+            width: 90%; /* Limits the width of the container */
+            margin: 20px auto; /* Centers the container */
+        }
+        
+        /* Styling for each image/text container */
+        .image-group {
+            text-align: center; /* Centers the image and the text */
+        }
+
+        /* Styling for the text below the image using <pre> */
+        .image-group pre {
+            margin-top: 5px;
+            font-size: 14px;
+            color: #333;
+        }
+
+        /* Basic Table Styling for improved look */
+        table {
+            width: 90%;
+            margin: 20px auto;
+            border-collapse: collapse; /* Removes double borders */
+        }
+
+        /* Improve table header/body distinction */
+        thead {
+            background-color: #f0f0f0; /* Light gray header */
+        }
+        
+        th, td {
+            border: 1px solid #ccc;
+            padding: 10px;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="image-row">
+        
+        <div class="image-group">
+            <img src="m1" alt="Menswear image 1" height="200px" width="200px">
+            <pre>Ethnic wear</pre>
+        </div>
+        
+        <div class="image-group">
+            <img src="m2" alt="Menswear image 2" height="200px" width="200px">
+            <pre>Business Casual</pre>
+        </div>
+        
+        <div class="image-group">
+            <img src="m3" alt="Menswear image 3" height="200px" width="200px">
+            <pre>Rockster</pre>
+        </div>
+        
+        <div class="image-group">
+            <img src="m4" alt="Menswear image 4" height="200px" width="200px">
+            <pre>Formal wear</pre>
+        </div>
+        
+        <div class="image-group">
+            <img src="m5" alt="Menswear image 5" height="200px" width="200px">
+            <pre>Artsy Look</pre>
+        </div>
+        
+    </div>
+    
+    <table border="1px" cellspacing="0" cellpadding="0">
+        <thead>
+            <tr>
+                <th>Meanswear types</th>
+                <th>Brand</th>
+                <th>Cost</th>
+                <th>color</th>
+                <th>Size</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Hipster</td>
+                <td>Lazy Oaf</td>
+                <td>3000</td>
+                <td>Black</td>
+                <td>XL</td>
+            </tr>
+            <tr>
+                <td>Bussiness causal</td>
+                <td>H&M</td>
+                <td>6,999</td>
+                <td>Dark Brown</td>
+                <td>42:R</td>
+            </tr>
+            <tr>
+                <td>Rockster</td>
+                <td>Jockey</td>
+                <td>7000</td>
+                <td>Dark grey</td>
+                <td>32:R</td>
+            </tr>
+            <tr>
+                <td>Sports wear</td>
+                <td>PUMA</td>
+                <td>3,499</td>
+                <td>Black Loose</td>
+                <td>L</td>
+            </tr>
+            <tr>
+                <td>Artsy</td>
+                <td>H&M</td>
+                <td>3999</td>
+                <td>Dark Beige</td>
+                <td>38R</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

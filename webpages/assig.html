@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cartoon Animated Scene — HTML + CSS Only</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;}
+    body{
+      height:100vh;
+      overflow:hidden;
+      background:linear-gradient(#aee2ff, #f5fcff);
+      position:relative;
+      font-family:sans-serif;
+    }
+
+    /* SKY ELEMENTS */
+    .airplane{
+      position:absolute;
+      top:5%;
+      left:-20%;
+      width:150px;
+      animation:planeFly 8s linear infinite ;
+    }
+    @keyframes planeFly{
+      0%{left:0%;transform:scaleX(1);}
+      45%{left:70%;transform:scaleX(1);}
+      55%{left:70%;transform:scaleX(-1);}
+      100%{left:0%;transform:scaleX(-1);}
+    }
+    .airplane1{
+      position:absolute;
+      top:30%;
+      left: 0%;
+      width:150px;
+      animation:plane 8s linear infinite ;
+    }
+    @keyframes plane{
+      0%{left:0%;transform:scaleX(1);}
+      35%{left:70%;transform:scaleX(1);}
+      75%{left:70%;transform:scaleX(-1);}
+      100%{left:0%;transform:scaleX(-1);}
+    }
+    .bird-single{
+      position:absolute;
+      top:25%;
+      left:5%;
+      width:70px;
+      animation:birdFly 10s linear infinite;
+    }
+    @keyframes birdFly{
+      0%{transform:translate(0,0) scale(1);opacity:1;}
+      40%{transform:translate(400px,-30px) scale(1);}
+      80%{transform:translate(700px,-60px) scale(0.8);opacity:.5;}
+      100%{transform:translate(800px,-70px) scale(0.5);opacity:0;}
+    }
+
+    .flock{
+      position:absolute;
+      top:10%;
+      right:10%;
+      width:150px;
+      animation:flockPulse 10s linear infinite;
+    }
+    @keyframes flockPulse{
+      0%,100%{transform:scale(1);}
+      60%{transform:scale(1.05);}
+    }
+    .cloud{
+      height: 200px;
+      width: 200px;
+      left: 200px;
+    }
+    .cloud1{
+      height: 200px;
+      width: 200px;
+      right: 200px;
+    }
+    /* ROAD */
+    .road{
+      position:absolute;
+      bottom:0;
+      width:100%;
+      height:20%;
+      background: black;
+      border-top:5px solid green;
+      overflow:hidden;
+    }
+
+    .bike{
+      position:absolute;
+      bottom:10%;
+      left:0%;
+      width:100px;
+      animation:bikeMove 8s linear infinite;
+      transform-origin:center;
+    }
+    @keyframes bikeMove{
+      0%{left:0%;transform:scaleX(1);}
+      45%{left:70%;transform:scaleX(1);}
+      55%{left:70%;transform:scaleX(-1);}
+      100%{left:0%;transform:scaleX(-1);}
+    }
+
+    .car{
+      position:absolute;
+      bottom:8%;
+      left:25%;
+      width:160px;
+    }
+/* LAND (SEA AREA) */
+.sea {
+  position: absolute;
+  bottom: 25%;
+  left: 0;
+  width: 100%;
+  height: 25%;
+  background: linear-gradient(#68b984, #4b8b3b);
+  border-top: 3px solid #4b8b3b;
+  overflow: hidden;
+}
+
+/* CONTAINER TO HOLD 3 GRASS IMAGES */
+.grass-container {
+  display: flex;
+  justify-content: center;  /* center them horizontally */
+  align-items: flex-end;
+  gap: 10px;
+  top: 50%;
+  width: 50%;
+  height: 10%;
+  position: relative;
+}
+
+/* INDIVIDUAL GRASS IMAGES */
+.grass {
+  width: 20%;
+  animation: grassWave 4s ease-in-out infinite;
+}
+
+@keyframes grassWave {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-6px) rotate(1deg); }
+}
+
+
+/* RIVER */
+.river {
+  position: absolute;
+  bottom: 20%;
+  right: 5%;
+  width: 450px;       /* pond width */
+  height: 220px;      /* pond height */
+  background: radial-gradient(ellipse at center, #5dc0ff 40%, #9be2ff 90%);
+  border: 3px solid #3daee9;
+  border-radius: 50%;
+  box-shadow: inset 0 0 20px rgba(0, 100, 200, 0.5);
+  animation: pondRipple 4s linear infinite;
+}
+
+/* gentle ripple effect */
+@keyframes pondRipple {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.03); opacity: 0.95; }
+}
+/* BOAT INSIDE THE POND */
+.boat {
+  position: absolute;
+  bottom: 35%;        /* raises it slightly within the pond */
+  left: 35%;          /* center-ish position inside pond */
+  width: 120px;       /* adjust as needed */
+  transform: rotate(-5deg);
+  animation: boatFloat 10
+  s ease-in-out infinite;
+}
+
+/* gentle floating motion */
+@keyframes boatFloat {
+  0%{left:0%;transform:scaleX(1);}
+      45%{left:70%;transform:scaleX(1);}
+      55%{left:70%;transform:scaleX(-1);}
+      100%{left:0%;transform:scaleX(-1);}
+}
+
+
+    
+  </style>
+</head>
+<body>
+
+ 
+  <img class="airplane" src="https://cdn.pixabay.com/photo/2013/07/12/13/53/aeroplane-147495_1280.png" alt="airplane">
+   <img class="airplane1" src="https://cdn.pixabay.com/photo/2013/07/12/13/53/aeroplane-147495_1280.png" alt="airplane">
+  <img class="cloud" src="https://cdn.pixabay.com/photo/2017/10/24/22/13/cloud-2886339_1280.png" alt="airplane">
+   <img class="cloud1" src="https://cdn.pixabay.com/photo/2017/10/24/22/13/cloud-2886339_1280.png" alt="airplane">
+  <img class="bird-single" src="https://cdn.pixabay.com/photo/2016/04/06/16/45/parrot-1312197_1280.png" alt="single bird">
+  <img class="flock" src="https://cdn.pixabay.com/photo/2012/04/12/22/22/flying-birds-30903_1280.png" alt="flock of birds">
+
+ <!-- LAND AREA WITH 3 GRASS SIDE BY SIDE -->
+<div class="sea">
+  <div class="grass-container">
+    <img class="grass" src="https://cdn.pixabay.com/photo/2016/05/26/18/11/lawn-1417835_1280.png" alt="grass">
+    <img class="grass" src="https://cdn.pixabay.com/photo/2016/05/26/18/11/lawn-1417835_1280.png" alt="grass">
+    <img class="grass" src="https://cdn.pixabay.com/photo/2016/05/26/18/11/lawn-1417835_1280.png" alt="grass">
+  </div>
+</div>
+
+  <div class="river">
+     <img class="boat" src="https://cdn.pixabay.com/photo/2017/01/30/14/11/cutter-2020911_1280.png" alt="">
+  </div>
+ 
+  <div class="road">
+    <img class="bike" src="https://cdn.pixabay.com/photo/2012/04/12/19/22/biker-30269_1280.png" alt="bicycle">
+    <img class="car" src="https://cdn.pixabay.com/photo/2016/12/31/01/43/auto-1941988_1280.png" alt="car">
+  </div>
+
+</body>
+</html> 

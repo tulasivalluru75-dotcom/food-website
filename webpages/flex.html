@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #flexcontainer {
+            height: 700px;
+            width: 500px;
+            background-color: pink;
+
+            /* scenerio1 */
+            display: flex;
+            flex-direction: row;
+            justify-content: space-around;
+            align-items: center;
+            /* flex-wrap: wrap;
+            row-gap: 90px;
+            column-gap: 90px; */
+            gap: 50px 40px;
+
+            /* scenerio2 */
+            /* display: flex;
+            flex-direction: column;
+            justify-content: space-around;
+            align-items: end; */
+        }
+
+        #parent {
+            height: 70vh;
+            width: 100vw;
+            display: flex;
+            justify-self: center;
+            align-items: center;
+        }
+
+        body {
+            background-color: aquamarine;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .items {
+            height: 100px;
+            width: 100px;
+            background-color: peru;
+            border: 4px solid azure;
+        }
+
+        #flex-item1 {
+            order: 5;
+            align-self: flex-end;
+        }
+
+        #flex-item2 {
+            order: 6;
+            flex-basis: 400px;
+        }
+
+        #flex-item3 {
+            order: 1;
+            flex-shrink: 10;
+        }
+        #flex-item4{
+            order: 3;
+        }
+        #flex-item5{
+            order: 2;
+        }
+        #flex-item6{
+            order: 4;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>FlexBox in CSS</h1>
+    <div id="parent">
+        <div id="flexcontainer">
+            <div class="items" id="flex-item1">FlexBox1</div>
+            <div class="items" id="flex-item2">FlexBox2</div>
+            <div class="items" id="flex-item3">FlexBox3</div>
+            <div class="items" id="flex-item4">FlexBox4</div>
+            <div class="items" id="flex-item5">FlexBox5</div>
+            <div class="items" id="flex-item6">FlexBox6</div>
+
+        </div>
+    </div>
+</body>
+</html>

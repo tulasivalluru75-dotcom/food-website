@@ -1,0 +1,76 @@
+*{
+margin:0;
+box-sizing: border-box;
+}
+body{
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: antiquewhite;
+}
+nav{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 80px;
+    background-color: rosybrown;
+}
+a{
+    color: ghostwhite;
+    text-decoration: none;
+    font-size: 20px;
+}
+.quote{
+    padding: 100px 0 100px 0;
+    background-image: url("https://static.vecteezy.com/system/resources/previews/045/359/734/non_2x/purple-flower-bouquet-arrangement-gift-ai-photo.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100%;
+    text-align: center;
+    color: beige;
+}
+.quote h6{
+    font-size: 22px;
+    width: 80vw;
+    margin: 0 auto 22px auto;
+}
+.quote h2{
+    font-size: 22px;
+    width: 80vw;
+    margin: 0 auto 22px auto;
+}
+.quote p{
+    font-size: 22px;
+    width: 70vw;
+    margin: 0 auto 32px auto;
+    background: rgba(0,0,0,0.15);
+    padding: 10px;
+    border-radius: 8px;
+}
+.quote button {
+    padding: 12px 45px;
+    font-size: 22px;
+    background-color: palevioletred;
+    color: aliceblue;
+    border-radius: 5px;
+    border: none;
+    transition: background 0.3s, color 0.3s;
+    cursor: pointer;
+}
+#position{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 700px;
+    gap: 20px;
+}
+#position input{
+    padding: 5px 50px;
+    border-radius: 4px;
+    border: none;
+}
+main{
+    height: 700px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}

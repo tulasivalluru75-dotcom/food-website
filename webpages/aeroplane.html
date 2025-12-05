@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body{
+            background-color: blanchedalmond;
+        }
+        #aeroplain{
+            position:absolute;
+      top:0%;
+      left:0%;
+      width:50px;
+      animation:planeFly 5s linear 0s infinite;
+        }   
+         @keyframes planeFly{
+      0%{left:-20%;transform:rotate(-5deg);}
+      50%{transform:rotate(5deg);}
+      100%{left:100%;transform:rotate(-5deg);}
+    }
+    </style>
+</head>
+<body>
+    <div id="aeroplain">
+        <img src="https://image.pngaaa.com/801/314801-small.png" alt="">
+        <img class="bird-single" src="https://th.bing.com/th/id/R.c64ecec04c619a2b5bc88dc8fe184146?rik=bPqeieET0AyGJw&riu=http%3a%2f%2fbirdsflight.com%2fwp-content%2fuploads%2f2012%2f03%2fosprey-bird-in-flight.jpg&ehk=erSLN8%2frsl0h3WP2CT6a80vTd3mS6A6gieqpl%2bKWt7s%3d&risl=&pid=ImgRaw&r=0" alt="single bird">
+    </div>
+</body>
+</html>

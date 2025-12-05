@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Div Only Transitions</title>
+<style>
+body {
+    background-color: #DCDCDC ;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+h1 {
+    margin: 20px 0;
+    font-size: 2em;
+    color: #333;
+    
+}
+
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 40px auto;
+    max-width: 1200px;
+}
+
+.container div {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    border-radius: 10px;
+    overflow: hidden;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Overlay: fade in + small rotation */
+.container div .overlay {
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    opacity: 0;
+    border-radius: inherit;
+    transform: rotate(0deg);
+    transition: opacity 3s ease, transform 3s ease;
+}
+
+.container div:hover .overlay {
+    opacity: 1;
+    transform: rotate(360deg); /* small clockwise rotation only */
+}
+
+/* Assign images for all 10 divs */
+.container div:nth-child(1) { background-image: url("https://cdn.pixabay.com/photo/2022/05/25/15/45/animal-7220871_1280.png"); }
+.container div:nth-child(1) .overlay { background-image: url("https://cdn.pixabay.com/photo/2025/10/02/14/13/goat-9868507_1280.png"); }
+
+.container div:nth-child(2) { background-image: url("https://cdn.pixabay.com/photo/2016/09/07/11/37/sunset-1651426_1280.jpg"); }
+.container div:nth-child(2) .overlay { background-image: url("https://media.istockphoto.com/id/942720736/vector/silhouette-palm-tree-and-hanging-decorative-party-lights-in-flat-icon-design-with-vintage.jpg?s=612x612&w=is&k=20&c=KYa3Guf9h6ZDYFGT76axf2Gq2SPTAfwAXyxaO_Unl4A="); }
+
+.container div:nth-child(3) { background-image: url("https://media.istockphoto.com/id/486755202/photo/torrent.jpg?s=612x612&w=is&k=20&c=mGCy-0sZAN1hbKfhgWRAMiD6hq0u4tdUbGWi-edrBAY="); }
+.container div:nth-child(3) .overlay { background-image: url("https://cdn.pixabay.com/photo/2023/09/25/10/46/krka-8274679_1280.jpg"); }
+
+.container div:nth-child(4) { background-image: url("https://cdn.pixabay.com/photo/2016/12/18/22/32/desert-1916882_1280.jpg"); }
+.container div:nth-child(4) .overlay { background-image: url("https://cdn.pixabay.com/photo/2023/01/10/09/51/sand-dunes-7709400_1280.jpg"); }
+
+.container div:nth-child(5) { background-image: url("https://cdn.pixabay.com/photo/2020/03/22/04/10/hourglass-4955799_1280.jpg"); }
+.container div:nth-child(5) .overlay { background-image: url("https://cdn.pixabay.com/photo/2024/02/22/11/36/table-8589816_1280.jpg"); }
+
+.container div:nth-child(6) { background-image: url("https://cdn.pixabay.com/photo/2017/01/03/19/41/forest-1950402_1280.jpg"); }
+.container div:nth-child(6) .overlay { background-image: url("https://cdn.pixabay.com/photo/2016/11/23/13/50/mountains-1852955_1280.jpg"); }
+
+.container div:nth-child(7) { background-image: url("https://cdn.pixabay.com/photo/2019/04/26/12/29/blue-4157419_1280.jpg"); }
+.container div:nth-child(7) .overlay { background-image: url("https://cdn.pixabay.com/photo/2020/06/06/04/20/lein-5265194_1280.jpg"); }
+
+.container div:nth-child(8) { background-image: url("https://cdn.pixabay.com/photo/2024/06/23/17/37/woman-8848561_1280.jpg"); }
+.container div:nth-child(8) .overlay { background-image: url("https://cdn.pixabay.com/photo/2015/11/03/10/23/watercolor-1020509_1280.jpg"); }
+
+.container div:nth-child(9) { background-image: url("https://cdn.pixabay.com/photo/2024/03/02/08/07/ai-generated-8607806_1280.jpg"); }
+.container div:nth-child(9) .overlay { background-image: url("https://cdn.pixabay.com/photo/2024/03/02/08/07/ai-generated-8607805_1280.jpg"); }
+
+.container div:nth-child(10) { background-image: url("https://cdn.pixabay.com/photo/2017/09/26/13/31/apple-2788616_1280.jpg"); }
+.container div:nth-child(10) .overlay { background-image: url("https://cdn.pixabay.com/photo/2016/11/30/15/23/apples-1873078_1280.jpg"); }
+
+/* Responsive */
+@media screen and (max-width: 800px) {
+    .container div { width: 140px; height: 140px; }
+}
+</style>
+</head>
+<body>
+<h1>Transition Properties In CSS💕</h1>
+<div class="container">
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+    <div><div class="overlay"></div></div>
+</div>
+</body>
+</html>

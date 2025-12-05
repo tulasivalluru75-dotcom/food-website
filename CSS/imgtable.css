@@ -1,0 +1,56 @@
+
+div{
+    height: 200px;
+    width: 500px;
+    background-color: indianred;
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.JvXD_d3rvW9wq0_zHzVD4QHaE7?cb=12&rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-repeat: no-repeat;
+    background-size: 500px 200px;
+   
+}
+#img1{
+    height: 200px;
+    width: 500px;
+    background-color: indianred;
+    background-image: url("https://cdn.pixabay.com/photo/2023/11/21/19/47/fall-8404115_1280.jpg");
+    background-repeat: repeat;
+    
+    background-size: 500px 200px;
+}
+#img2{
+    height: 200px;
+    width:500px;
+    background-color: azure;
+    background-image: url("https://cdn.pixabay.com/photo/2025/09/07/05/48/autumn-leaf-9819979_1280.jpg");
+   
+}
+#img3{
+    height: 200px;
+    width:500px;
+    background-color: azure;
+    background-image: url("https://cdn.pixabay.com/photo/2025/09/04/14/58/horse-9815867_1280.jpg");
+}
+#img4{
+    height: 200px;
+    width:500px;
+    background-color: azure;
+    background-image: url("https://cdn.pixabay.com/photo/2025/08/27/07/33/heart-9799423_1280.jpg");
+}
+#img5{
+    height: 200px;
+    width:500px;
+    background-color: azure;
+    background-image: url("https://cdn.pixabay.com/photo/2020/05/05/18/33/flower-5134415_1280.jpg");
+}
+#img6{
+    height: 200px;
+    width:500px;
+    background-color: azure;
+    background-image: url("https://cdn.pixabay.com/photo/2025/07/24/04/44/tulip-9731873_1280.jpg");
+}
+#img7{
+    height: 200px;
+    width:500px;
+    background-color: azure;
+    background-image: url("https://media.istockphoto.com/id/1393708668/photo/tulips.jpg?s=1024x1024&w=is&k=20&c=V17eN2Xrwy47I6BgPMfpMSRcgXfFZKcVc8QYHTdHWSY=");
+}

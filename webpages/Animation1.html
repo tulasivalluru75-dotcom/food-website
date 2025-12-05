@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #task{
+            height: 400px;
+            width: 400px;
+            background-color: red;
+            /* animation-name: task1;
+            animation-duration: 3s;
+            animation-timing-function: linear;
+            animation-delay: 0s; */
+            animation: task1 10s linear 0s infinite reverse;
+        }
+        body{
+            background-color: peachpuff;
+        }
+        @keyframes task1{
+            0%{
+                background-color: hotpink;
+                position: absolute;
+                top:0;
+                left: 0;
+            }
+            25%{
+                background-color: palevioletred;
+                position: absolute;
+                top: 500px;
+                left: 0;
+            }
+            50%{
+                background-color: rosybrown;
+                position: absolute;
+                top: 600px;
+                bottom: 500px;
+            }
+            75%{
+                background-color: brown;
+                position: absolute;
+                top: 0;
+                left: 600px;
+            }
+            100%{
+                background-color: blue;
+                position: absolute;
+                left: 0;
+                top: 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div id="task"></div>
+</body>
+</html>

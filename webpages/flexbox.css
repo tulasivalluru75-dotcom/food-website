@@ -1,0 +1,216 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+main {
+    height: 700px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main>div {
+    height: 500px;
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+main>div>div:nth-child(1) {
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/03/Image_02-2.jpg");
+    background-repeat: no-repeat;
+    background-size: 400px 400px;
+}
+
+main>div>div:nth-child(2) {
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/03/recipe_image_26.jpg");
+    background-repeat: no-repeat;
+    background-size: 400px 400px;
+}
+
+main>div>div:nth-child(3) {
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/03/Image_04.jpg");
+    background-repeat: no-repeat;
+    background-size: 400px 400px;
+}
+
+main>#second>div:nth-child(1) {
+    height: 80px;
+    width: 200px;
+    background-image: linear-gradient(plum);
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main>#second>div:nth-child(2) {
+    height: 80px;
+    width: 200px;
+    background-image: linear-gradient(aliceblue);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main>#second>div:nth-child(3) {
+    height: 80px;
+    width: 200px;
+    background-image: linear-gradient(aliceblue);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+section {
+    height: 600px;
+    width: 100%;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section>div {
+    height: 300px;
+    width: 70%;
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+section>div>div:nth-child(1) {
+    height: 100px;
+    width: 100%;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section>div>div:nth-child(2) {
+    height: 100px;
+    width: 100%;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section>div>div:nth-child(3) {
+    height: 100px;
+    width: 100%;
+    background-color: beige;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+section>div>div>p {
+    width: 800px;
+    text-align: center;
+}
+
+button {
+    color: pink;
+}
+
+h6 {
+    color: pink;
+}
+
+#one {
+    height: 700px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#one>div {
+    height: 500px;
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#one>div>div:nth-child(1) {
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/03/Image_05.jpg");
+    background-repeat: no-repeat;
+    background-size: 400px 400px;
+}
+
+#one>div>div:nth-child(2) {
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/03/recipe_image_06.jpg");
+    background-repeat: no-repeat;
+    background-size: 400px 400px;
+}
+
+#one>div>div:nth-child(3) {
+    height: 400px;
+    width: 400px;
+    background-color: yellow;
+    background-image: url("https://www.elegantthemes.com/layouts/wp-content/uploads/2018/03/Image_07.jpg");
+    background-repeat: no-repeat;
+    background-size: 400px 400px;
+}
+
+#one>#two>div:nth-child(1) {
+    height: 80px;
+    width: 200px;
+    background-image: linear-gradient(plum);
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#one>#two>div:nth-child(2) {
+    height: 80px;
+    width: 200px;
+    background-image: linear-gradient(plum);
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#one>#two>div:nth-child(3) {
+    height: 80px;
+    width: 200px;
+    background-image: linear-gradient(plum);
+    background-color: aquamarine;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

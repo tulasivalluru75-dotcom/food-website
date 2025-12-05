@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Table Layout</title>
+</head>
+<body>
+
+<table border="2" width="800" height="500" cellspacing="20px" cellpadding="20px" bgcolor="pink">
+  <tr>
+    <!-- Left Column -->
+    <td width="50%">
+      <table border="2" width="100%" height="100%" bgcolor="hotpink" cellspacing="5px" cellpadding="10px" bgcolor="grey">
+        <tr>
+          <td cellspacing="5px" cellpadding="5px">Block 1</td>
+        </tr>
+        <tr>
+          <td>
+            <table border="2" width="100%" height="100%" bgcolor="pink" cellspacing="20px">
+              <tr>
+                <td>Block 2a</td>
+                <td>Block 2b</td>
+                
+              </tr>
+            </table>
+          </td>
+        </tr>
+        <tr>
+          <td>Block 3</td>
+        </tr>
+        <tr>
+          <td>Audio</td>
+        </tr>
+      </table>
+    </td>
+
+    <!-- Right Column -->
+    <td width="50%">
+      <table border="2" width="100%" height="100%" cellspacing="10px">
+        <tr>
+          <td rowspan="3">Box 1</td>
+          <td >Box 2</td>
+           <td rowspan="2">Box 3</td>
+        </tr>
+        <tr>
+          <!-- <td>Box 4</td>  -->
+           <td>Box 5</td> 
+          <!-- <td>Box 6</td> -->
+        </tr>
+        <tr>
+          <!-- <td>Box 7</td>  -->
+          <td>Box 8</td>
+          <td>Box 9</td>
+        </tr>
+        <tr>    
+        </tr>
+        <tr>
+          <td colspan="3">video</td>
+        </tr>
+      </table>
+    </td>
+  </tr>
+</table>
+
+</body>
+</html>

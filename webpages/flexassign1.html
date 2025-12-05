@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    #parent {
+        height: 350px;
+        width: 600px;
+        background-color: gold;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        gap: 50px 40px;
+
+    }
+
+    #parent1 {
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        justify-self: center;
+        align-items: center;
+    }
+
+    .child {
+        height: 100px;
+        width: 100px;
+        background-color: firebrick;
+        border: 4px solid peru;
+        display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    body {
+        background-color: bisque;
+    }
+
+    #box1 {
+        height: 100px;
+        width: 100px;
+    }
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        /* Keeps image proportional */
+    }
+</style>
+
+
+<body>
+        <div id="parent1">
+            <div id="parent">
+                <div id="child" id="box1"><img
+                        src="https://cdn.pixabay.com/photo/2024/12/24/11/29/bird-9288255_1280.jpg" alt=""></div>
+                <div id="child" id="box2"> <img
+                        src="https://cdn.pixabay.com/photo/2025/10/05/07/11/candles-9874140_1280.jpg" alt=""></div>
+                <div id="child" id="box3">
+                    <p>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Repellat sed qui fugiat iusto iure
+                        quasi
+                        consequatur nihil consectetur architecto perspiciatis sapiente, quos similique dolorem ipsum
+                        repellendus? Ipsum, voluptatibus error facere soluta, totam odit ipsa qui consequuntur in
+                        excepturi
+                        aperiam iure doloremque cupiditate tempora ex! Rerum repellat blanditiis iste officiis et natus,
+                        illo
+                        est vitae, doloremque fugiat veniam ex odit aut pariatur laboriosam, officia eum vel veritatis!
+                        Impedit
+                        obcaecati et repellendus?
+                        <button>Click</button>
+                        <button>Buy</button>
+                    </p>
+                </div>
+            </div>
+        </div>
+</body>
+
+</html>

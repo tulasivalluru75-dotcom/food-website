@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #grid-container {
+            height: 90vh;
+            width: 90vw;
+            background-color: blue;
+            display: grid;
+            grid-template-columns: 24% 24% 24% 24%;
+            grid-template-rows: 210px 210px 210px;
+            color: yellow;
+            gap: 5px 15px;
+            padding: 10px;
+            
+        }
+
+        #flex-container {
+            height: 100vh;
+            width: 100vw;
+            background-color: pink;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .items {
+            background-color: aqua;
+            border: 2px solid black;
+        }
+
+        #grid-items1 {
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 1;
+            grid-row-end: 2;
+        }
+
+        #grid-items2 {
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 1;
+            grid-row-end: 2;
+            background-image: url("https://media.istockphoto.com/id/1370630918/photo/purple-magnolia-flower-magnolia-felix-isolated-on-white-background-with-clipping-path.jpg?s=612x612&w=0&k=20&c=N4_DMM4CdVK-t5NmD31D6vxhcfSpeDGyJV08y_KmdbM=");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items3 {
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 1;
+            grid-row-end: 2;
+            background-image: url("https://media.istockphoto.com/id/171272238/photo/calendula.jpg?s=612x612&w=0&k=20&c=i__jy4QAbk8XgwG7F5Zt4HWG95wn9XocVGIXvWcPyf8=");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items4 {
+            grid-column-start: 4;
+            grid-column-end: 5;
+            grid-row-start: 1;
+            grid-row-end: 2;
+            background-image: url("https://media.istockphoto.com/id/2235490533/photo/adenium-obesum-pink-flowers-with-green-leaves-in-plant-desert-rose-flowers-in-garden.jpg?s=612x612&w=0&k=20&c=cp_PxY2N9Yj04ELaRRRzkg7k413pAJn81Z85w9THi9M=");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items5 {
+            grid-column-start: 1;
+            grid-column-end: 3;
+            grid-row-start: 2;
+            grid-row-end: 3;
+        }
+
+        #grid-items6 {
+            grid-column-start: 3;
+            grid-column-end: 5;
+            grid-row-start: 2;
+            grid-row-end: 3;
+            background-image: url("https://cdn.pixabay.com/photo/2016/05/15/15/12/hepatica-1393813_1280.jpg");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items7 {
+            grid-column-start: 1;
+            grid-column-end: 2;
+            grid-row-start: 3;
+            grid-row-end: 4;
+            background-image: url("https://media.istockphoto.com/id/183764567/photo/colorful-daisies-focus-on-madeira-deep-rose-marguerite-daisy.jpg?s=612x612&w=0&k=20&c=JUbG7qq-9mATO3UfSEauXfrItjjmPTVxpTK5KcxYZyI=");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items8 {
+            grid-column-start: 2;
+            grid-column-end: 3;
+            grid-row-start: 3;
+            grid-row-end: 4;
+            background-image: url("https://media.istockphoto.com/id/157332867/photo/dogwood-blossom.jpg?s=612x612&w=0&k=20&c=YsA4RnwhArBfMjXv5S-WJujb9IB65JaS9kgDkLHI3I4=");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items9 {
+            grid-column-start: 3;
+            grid-column-end: 4;
+            grid-row-start: 3;
+            grid-row-end: 4;
+            background-image: url("https://media.istockphoto.com/id/1294416926/photo/isolated-blue-anemone-flower-on-white-background.jpg?s=612x612&w=0&k=20&c=iOVkqJo5v32V9tjaLUIE4sHnGL0thlt6ufo8NKQVv0o=");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items10 {
+            grid-column-start: 4;
+            grid-column-end: 5;
+            grid-row-start: 3;
+            grid-row-end: 4;
+            background-image: url("https://media.istockphoto.com/id/157374083/photo/luxury-purple-lily-on-white-background.jpg?s=612x612&w=0&k=20&c=6uWuSAwuehudAP6JPRFTbpwGjZ-yLZpZtoIKV6WAJ-Q=");
+            background-repeat: no-repeat;
+            background-size: 100% 100%;
+        }
+
+        #grid-items1 div #boxa {
+            border: 2px solid wheat;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-image: url("https://media.istockphoto.com/id/155150763/photo/a-bouquet-of-pink-and-purple-flowers.jpg?s=612x612&w=0&k=20&c=DDb8e0yo6EkibRSFrfkCuBLLzrHU10w4lhNbFMdw0EM=");
+        }
+
+        #grid-items1 div #boxb {
+            border: 2px solid wheat;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-image: url("https://media.istockphoto.com/id/2210238481/photo/the-amaryllis-flowers.jpg?s=612x612&w=0&k=20&c=wmM5hvLhouXhmOBacDHn5TsrhSEDoApq-IC_K4UyUrI=");
+        }
+
+        #grid-items1 div #boxc {
+            border: 2px solid wheat;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-image: url("https://media.istockphoto.com/id/155006614/photo/pink-and-mauve-rose-flower-bouquet-isolated-on-white-shadows.jpg?s=612x612&w=0&k=20&c=hyIa5FEuLbI1wG9pfdepF7bXuVsC0pZZw-hyXuLUY_Y=");
+        }
+
+        #grid-items1 div #boxd {
+            border: 2px solid wheat;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-image: url("https://media.istockphoto.com/id/653846660/photo/colorful-orchid-flowers.jpg?s=612x612&w=0&k=20&c=UBZVsbImF5m6LhiGSlJ4HdB_P1oqmX9CVMC5EzgsaZI=");
+        }
+
+        #grid-items1,
+        #grid-items5 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        #grid-items1>div,
+        #grid-items5>div {
+            height: 100%;
+            width: 100%;
+            border: 2px solid white;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+        }
+
+        #boxa {
+            background-image: url("https://cdn.pixabay.com/photo/2020/04/24/13/46/rose-5086924_1280.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            border: 2px solid white;
+        }
+
+        #boxb {
+            background-image: url("https://cdn.pixabay.com/photo/2017/10/26/23/58/pink-2892821_1280.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            border: 2px solid white;
+        }
+
+        #boxc {
+            background-image: url("https://cdn.pixabay.com/photo/2017/06/18/21/37/rose-2417334_1280.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            border: 2px solid white;
+        }
+
+        #boxd {
+            background-image: url("https://cdn.pixabay.com/photo/2018/04/26/19/38/rose-3352891_1280.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            border: 2px solid white;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="flex-container">
+        <div id="grid-container">
+            <div id="grid-items1" class="items">
+                <div id="boxa">BoxA</div>
+                <div id="boxb">BoxB</div>
+            </div>
+            <div id="grid-items2" class="items">Box2</div>
+            <div id="grid-items3" class="items">Box3</div>
+            <div id="grid-items4" class="items">Box4</div>
+            <div id="grid-items5" class="items">
+                <div id="boxc">BoxC</div>
+                <div id="boxd">BoxD</div>
+            </div>
+            <div id="grid-items6" class="items">Box6</div>
+            <div id="grid-items7" class="items">Box7</div>
+            <div id="grid-items8" class="items">Box8</div>
+            <div id="grid-items9" class="items">Box9</div>
+            <div id="grid-items10" class="items">Box10</div>
+        </div>
+    </div>
+</body>
+
+</html>
